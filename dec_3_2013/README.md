@@ -42,6 +42,16 @@ The email of January 13, 2019, whole:
 
 > dec 3 rd 2013, in wash,dc meeting=at airport. . larry said you have no recollection?= or at least he was not aware of your request and our conversations = odd ,
 
+## What Bill Gates said in 2019
+
+CNBC, September 10, 2019, reporting an interview Bill Gates gave The Wall Street Journal:
+
+> "I met him. I didn't have any business relationship or friendship with him. I didn't go to New Mexico or Florida
+> or Palm Beach or any of that," Gates told the newspaper in an interview published Tuesday.
+
+Source: <https://www.cnbc.com/2019/09/10/bill-gates-met-with-jeffrey-epstein-to-connect-with-rich-people.html>
+(read 2026-12-07; row in `statements.tsv`). The Wall Street Journal's own page was not read.
+
 ## What the pages do not say
 
 The thread arranges a meeting. The schedule lists the appointment as to be decided; the 2019 email speaks of a
@@ -53,6 +63,8 @@ The thread prints "Bill"; no page of it prints "Gates".
 
 - `strings.tsv`: every line set in type on the card, word for word as its page prints it, read from the page
   image. `[bar]` marks a black bar. A row with `may_be_set_in_type` = `no` shows only inside a page crop.
+- `statements.tsv`: the public statement quoted above, word for word as its page prints it, with the address of
+  the page and the day it was read.
 - `pages/`: the five released pages, rendered at 200 dpi, black bars as released, with `pages/SHA256SUMS`.
 - `figure/`: the card (`figure.png`, `figure_1200.png`), the page it is rendered from (`figure.html`), the five
   page crops it shows (`crops/`, `crops.tsv`) and the list of every text on it (`elements.tsv`).
