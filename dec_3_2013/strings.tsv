@@ -1,0 +1,32 @@
+string_id	doc	page_efta	page	part	text_as_printed	may_be_set_in_type	note
+T1	EFTA01752808	EFTA01752809	2	header	From: Chris Cole | Sent: Monday, December 02, 2013 2:51 PM | To: Lindsay Sowders; Yeon Cramer | Subject: Last meeting at FBO tomorrow	yes	the first message of the thread, at the foot of page 2
+T2	EFTA01752808	EFTA01752809	2	line	Can you please confirm with Boris the following:	yes	
+T3	EFTA01752808	EFTA01752809	2	line	The meeting with Mr. Epstein at the FBO is still possible if we arrive around 430-4:45p	yes	
+T4	EFTA01752808	EFTA01752809	2	line	How long the meeting will be?	yes	
+T5	EFTA01752808	EFTA01752809	2	line	We need to know as soon as possible as Mente has to jump through a few hoops if the departure is later than 1759. DCA is never easy in terms of slots.	yes	
+T6	EFTA01752808	EFTA01752809	2	header	From: Yeon Cramer | Sent: Monday, December 2, 2013 6:13 PM | To: Boris Nikolic | Cc: Chris Cole; Lindsay Sowders | Subject: RE: Last meeting at FBO tomorrow	yes	
+T7	EFTA01752808	EFTA01752809	2	line	Boris, can you please let us know if Jeffery can meet tomorrow between 4:40pm – 4:45pm?	yes	'Jeffery' as printed
+T8	EFTA01752808	EFTA01752809	2	line	The meeting location is actually at the DCA airport. They have a private room where they can meet.	yes	
+T9	EFTA01752808	EFTA01752809	2	line	Bill will need to depart no later than 6pm.	yes	the page prints 'Bill'; no page of this document prints 'Gates'
+T10	EFTA01752808	EFTA01752809	2	header	From: Boris Nikolic | Sent: Monday, December 2, 2013 3:24 PM | To: Yeon Cramer | Cc: Chris Cole; Lindsay Sowders | Subject: RE: Last meeting at FBO tomorrow	yes	the printed times of the messages are not in one time zone; do not order the messages by them
+T11	EFTA01752808	EFTA01752809	2	line	Yes – let's have them meet at the planned/time location.	yes	
+T12	EFTA01752808	EFTA01752809	2	line	I will not be there.	yes	
+T13	EFTA01752808	EFTA01752809	2	line	Please send me the address that I can send it to Jeffery.	yes	
+T14	EFTA01752808	EFTA01752809	2	line	Lindsay.Sowders@bgC3.com	yes	in Lindsay Sowders's signature block, under 'Executive Business Administrator'
+T15	EFTA01752808	EFTA01752808	1	header	From: Lindsay Sowders | Sent: Monday, December 2, 2013 6:25 PM | To: Boris Nikolic; Yeon Cramer | Cc: Chris Cole | Subject: RE: Last meeting at FBO tomorrow	yes	
+T16	EFTA01752808	EFTA01752808	1	line	Thank you Boris. I'll put this meeting in the schedule. Hopefully we'll have exact timing by EOD today.	yes	
+T17	EFTA01752808	EFTA01752808	1	header	From: Yeon Cramer | Sent: Monday, December 2, 2013 7:32 PM | To: Boris Nikolic | Subject: RE: Last meeting at FBO tomorrow	yes	
+T18	EFTA01752808	EFTA01752808	1	line	DCA hanger 7	yes	the next printed line is a telephone number: not for set type
+T19	EFTA01752808	EFTA01752808	1	header	"From: Boris Nikolic <[bar]> | To: ""Jeffrey Epstein (jeevacation@gmail.com)"" <jeevacation@gmail.com> | Subject: FW: Last meeting at FBO tomorrow | Sent: Tuesday, December 3, 2013 3:34:46 AM"	yes	the top message; this header prints the name beside the address
+T20	EFTA01752808	EFTA01752808	1	line	The address for your mtg tmr is below.	yes	
+T21	EFTA01752808	EFTA01752808	1	line	See you at 3pm!	yes	
+S1	EFTA00284873	EFTA00284873	1	header	Tuesday Dec. 3, 2013 NY	yes	the day's header, bold and underlined, at the foot of page 1; the day runs on to page 2
+S2	EFTA00284873	EFTA00284874	2	line	12:30pm Wheels up via charter from Meridian Teterboro ([bar])	yes	
+S3	EFTA00284873	EFTA00284874	2	line	1:30pm Arrive Ronald Reagan National, Signature Flight Support, Washington National Airport, [bar])	yes	
+S4	EFTA00284873	EFTA00284874	2	line	3:00pm Appt w/Boris Nikolic ([bar])	yes	
+S5	EFTA00284873	EFTA00284874	2	line	TBD Appt w/Bill Gates(?)	yes	
+S6	EFTA00284873	EFTA00284874	2	line	6:30pm Wheels up from Ronald Reagan National, Signature Flight Support, Washington Nat'l Airport, [bar]) to Teterboro, NY	yes	
+S7	EFTA00284873	EFTA00284874	2	line	2:00pm Appt w/Reid Weingarten at his office	no	stands on the page between S3 and S4; may show in a page crop, not in set type
+S8	EFTA00284873	EFTA00284874	2	line	3:30pm JE to Call Joe Pagano ([bar])	no	stands on the page between S4 and S5; may show in a page crop, not in set type
+E1	EFTA02605231	EFTA02605231	1	header	From: J <jeevacation@gmail.com> | Sent: Sunday, January 13, 2019 3:29 PM | To: Bill Gates	yes	
+E2	EFTA02605231	EFTA02605231	1	line	dec 3 rd 2013, in wash,dc meeting=at airport. . larry said you have no recollection?= or at least he was not aware of your request and our conversations = odd ,	yes	the whole body, as printed: the '=' marks, the stray '.', the spaces before 'odd' and the closing comma are on the page; runs of spaces are written as one

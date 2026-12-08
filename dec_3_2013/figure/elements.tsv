@@ -1,0 +1,52 @@
+eid	kind	string_id	field	red	text
+kick	label			no	U.S. Justice Department, Epstein releases
+title	joining			no	December 3, 2013: three released documents, one day
+second	joining			yes	"The 2013 thread prints only ""Bill"". Epstein's schedule for the same day prints ""Appt w/Bill Gates(?)"". In 2019 an email from Epstein's address to Bill Gates names the day, the city and the airport."
+r1.num	label			no	1
+r1.kick	label			no	The day before
+r1.date	label			no	Dec. 2, 2013
+r1.datenote	label			no	Six of its messages are dated December 2, 2013. The top one is stamped Tuesday, December 3, 2013 3:34:46 AM.
+r1.doc	label			no	EFTA01752808 · an email thread
+r1.01	set	T1	3	no	Subject: Last meeting at FBO tomorrow
+r1.02	set	T6	0	no	From: Yeon Cramer
+r1.03	set	T8		no	The meeting location is actually at the DCA airport. They have a private room where they can meet.
+r1.04	set	T9		yes	Bill will need to depart no later than 6pm.
+r1.05	set	T10	0	no	From: Boris Nikolic
+r1.06	set	T11		no	Yes – let's have them meet at the planned/time location.
+r1.07	set	T12		no	I will not be there.
+r1.08	label			no	A signature on the thread:
+r1.09	set	T14		no	Lindsay.Sowders@bgC3.com
+r1.10	set	T17	0	no	From: Yeon Cramer
+r1.11	set	T18		no	DCA hanger 7
+r1.c1	set	T19	0	no	From: Boris Nikolic <[bar]>
+r1.12	set	T19	3	no	Sent: Tuesday, December 3, 2013 3:34:46 AM
+r1.13	set	T19	1	no	"To: ""Jeffrey Epstein (jeevacation@gmail.com)"" <jeevacation@gmail.com>"
+r1.14	set	T20		no	The address for your mtg tmr is below.
+c1.cap	caption			no	EFTA01752809 (page 2 of the thread), as released
+c2.cap	caption			no	EFTA01752808 (page 1 of the thread, top), as released
+r2.num	label			no	2
+r2.kick	label			no	The day
+r2.date	label			no	Dec. 3, 2013
+r2.datenote	label			no	A Tuesday.
+r2.doc	label			no	EFTA00284873 · Epstein's schedule for December 2013
+r2.01	set	S1		no	Tuesday Dec. 3, 2013 NY
+r2.02	set	S3		no	1:30pm Arrive Ronald Reagan National, Signature Flight Support, Washington National Airport, [bar])
+r2.03	set	S4		no	3:00pm Appt w/Boris Nikolic ([bar])
+r2.04	set	S5		yes	TBD Appt w/Bill Gates(?)
+r2.05	set	S6		no	6:30pm Wheels up from Ronald Reagan National, Signature Flight Support, Washington Nat'l Airport, [bar]) to Teterboro, NY
+c3.cap	caption			no	EFTA00284873, the day's header, as released
+c4.cap	caption			no	EFTA00284874, the same day, as released
+r3.num	label			no	3
+r3.kick	label			no	Five years later
+r3.date	label			no	Jan. 13, 2019
+r3.doc	label			no	EFTA02605231 · an email
+r3.01	set	E1	0	no	From: J <jeevacation@gmail.com>
+r3.02	set	E1	1	no	Sent: Sunday, January 13, 2019 3:29 PM
+r3.03	set	E1	2	no	To: Bill Gates
+r3.04	set	E2		yes	dec 3 rd 2013, in wash,dc meeting=at airport. . larry said you have no recollection?= or at least he was not aware of your request and our conversations = odd ,
+c5.cap	caption			no	EFTA02605231, as released
+foot.order	foot			no	The thread is shown in the page's own order, read from the bottom up: page 2, then page 1.
+foot.arranges	foot			no	The thread arranges a meeting. The schedule lists the appointment as to be decided; the 2019 email speaks of a meeting at the airport in Washington that day. None of these pages reports the meeting held.
+foot.bill	foot			no	"The thread prints ""Bill""; no page of it prints ""Gates""."
+foot.type	foot			no	Lines in type are copied as printed; [bar] marks a black bar. Page crops are cut from renders at 200 dpi, black bars as released, nothing redrawn.
+foot.source	foot			no	Source: U.S. Justice Department, Epstein releases: EFTA01752808 (pages EFTA01752808 and EFTA01752809), EFTA00284873 (pages EFTA00284873 and EFTA00284874), EFTA02605231.

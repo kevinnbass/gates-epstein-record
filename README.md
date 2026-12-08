@@ -17,12 +17,13 @@ detail the two readings could not settle.
 
 ## What is here
 
-| Folder | Figure | Documents in the headline |
+| Folder | Figure | What it shows |
 |---|---|---|
-| [`by_year_and_name/`](by_year_and_name/) | The documents by year, then by subject and name | 901 |
+| [`by_year_and_name/`](by_year_and_name/) | The documents by year, then by subject and name | at least 901 documents, counted by year, subject and name |
+| [`dec_3_2013/`](dec_3_2013/) | December 3, 2013: three released documents, one day | three documents in their own words; it counts nothing |
 
-Each folder holds the figure, the tables it is drawn from, a program that recounts every number on the figure from
-those tables, and the files that redraw the figure from its table.
+Each folder holds its figure, the table the figure is drawn from and the files that draw it again.
+`by_year_and_name/` also holds a program that recounts every number on its figure.
 
 ## Finding a document
 
