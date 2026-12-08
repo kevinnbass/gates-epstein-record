@@ -1,0 +1,271 @@
+image	eid	kind	text	mark_id	source_column	source_value
+1	kicker	fixed	Bill Gates and Jeffrey Epstein · the documents by year, then by subject and name	-	script	Bill Gates and Jeffrey Epstein · the documents by year, then by subject and name
+1	kicker2	fixed	2009 to 2025, by the year each document prints	-	year range of year rows	2009|2025
+1	title.p1	fixed	At least 	-	script	At least 
+1	title.total	number	901	c-total	value	901
+1	title.p2	fixed	 documents sent by Bill Gates, carrying a message of his, sent to him, carrying a message to him, or written about him	-	headline roles of year_segment rows	sent_by_gates,carries_his_message,sent_to_gates,carries_message_to_him,written_about
+1	sub.p1	fixed	Counted in the 2,424 released documents that this project's earlier Gates files cite, each in the year it prints, then by what its pages record and whom they name. 	c-meta-universe_documents	value	2424
+1	sub.state	state	Read twice from the page images, differences settled.	c-meta-state	value	checked
+1	ytot.2009	number	9	c-yeartotal-2009	value	9
+1	yhang.2009	number	4	c-seg-2009-named_in_passing	value	4
+1	yfni.2009	number	4	c-seg-2009-first_name_or_initials	value	4
+1	ylab.2009	axis	2009	-	key	2009
+1	ytot.2010	number	36	c-yeartotal-2010	value	36
+1	yhang.2010	number	13	c-seg-2010-named_in_passing	value	13
+1	yfni.2010	number	25	c-seg-2010-first_name_or_initials	value	25
+1	ylab.2010	axis	2010	-	key	2010
+1	ytot.2011	number	105	c-yeartotal-2011	value	105
+1	yhang.2011	number	40	c-seg-2011-named_in_passing	value	40
+1	yfni.2011	number	90	c-seg-2011-first_name_or_initials	value	90
+1	ylab.2011	axis	2011	-	key	2011
+1	ytot.2012	number	78	c-yeartotal-2012	value	78
+1	yhang.2012	number	32	c-seg-2012-named_in_passing	value	32
+1	yfni.2012	number	25	c-seg-2012-first_name_or_initials	value	25
+1	ylab.2012	axis	2012	-	key	2012
+1	ytot.2013	number	313	c-yeartotal-2013	value	313
+1	yhang.2013	number	36	c-seg-2013-named_in_passing	value	36
+1	yfni.2013	number	158	c-seg-2013-first_name_or_initials	value	158
+1	ylab.2013	axis	2013	-	key	2013
+1	ytot.2014	number	256	c-yeartotal-2014	value	256
+1	yhang.2014	number	46	c-seg-2014-named_in_passing	value	46
+1	yfni.2014	number	57	c-seg-2014-first_name_or_initials	value	57
+1	ylab.2014	axis	2014	-	key	2014
+1	ytot.2015	number	21	c-yeartotal-2015	value	21
+1	yhang.2015	number	11	c-seg-2015-named_in_passing	value	11
+1	yfni.2015	number	11	c-seg-2015-first_name_or_initials	value	11
+1	ylab.2015	axis	2015	-	key	2015
+1	ytot.2016	number	8	c-yeartotal-2016	value	8
+1	yhang.2016	number	6	c-seg-2016-named_in_passing	value	6
+1	yfni.2016	number	4	c-seg-2016-first_name_or_initials	value	4
+1	ylab.2016	axis	2016	-	key	2016
+1	ytot.2017	number	37	c-yeartotal-2017	value	37
+1	yhang.2017	number	8	c-seg-2017-named_in_passing	value	8
+1	yfni.2017	number	6	c-seg-2017-first_name_or_initials	value	6
+1	ylab.2017	axis	2017	-	key	2017
+1	ytot.2018	number	3	c-yeartotal-2018	value	3
+1	yhang.2018	number	9	c-seg-2018-named_in_passing	value	9
+1	yfni.2018	number	2	c-seg-2018-first_name_or_initials	value	2
+1	ylab.2018	axis	2018	-	key	2018
+1	ytot.2019	number	12	c-yeartotal-2019	value	12
+1	yhang.2019	number	4	c-seg-2019-named_in_passing	value	4
+1	ylab.2019	axis	2019	-	key	2019
+1	ytot.2020	number	3	c-yeartotal-2020	value	3
+1	ylab.2020	axis	2020	-	key	2020
+1	ytot.2021	number	2	c-yeartotal-2021	value	2
+1	ylab.2021	axis	2021	-	key	2021
+1	ylab.2022	axis	2022	-	key	2022
+1	ytot.2023	number	1	c-yeartotal-2023	value	1
+1	ylab.2023	axis	2023	-	key	2023
+1	ylab.2024	axis	2024	-	key	2024
+1	ytot.2025	number	1	c-yeartotal-2025	value	1
+1	ylab.2025	axis	2025	-	key	2025
+1	ytot.none	number	16	c-yeartotal-none	value	16
+1	yhang.none	number	7	c-seg-none-named_in_passing	value	7
+1	yfni.none	number	2	c-seg-none-first_name_or_initials	value	2
+1	ylab.none.1	axis	no printed	-	key	none
+1	ylab.none.2	axis	year	-	key	none
+1	legend.sent_by_gates	legend	sent by Gates	-	label of year_segment rows	sent_by_gates
+1	legend.carries_his_message	legend	his message, carried in another's email	-	label of year_segment rows	carries_his_message
+1	legend.sent_to_gates	legend	sent to Gates	-	label of year_segment rows	sent_to_gates
+1	legend.carries_message_to_him	legend	a message to him, carried in another's email	-	label of year_segment rows	carries_message_to_him
+1	legend.written_about	legend	written about him	-	label of year_segment rows	written_about
+1	legend.below	fixed	Below the line, outside every total:	-	script	Below the line, outside every total:
+1	legend.named_in_passing	legend	names him in passing	-	label of year_segment rows	named_in_passing
+1	legend.first_name_or_initials	legend	"no page prints ""Gates"": a first name, initials or a handle only"	-	label of year_segment rows	first_name_or_initials
+1	years.h	fixed	Documents each year, by how Gates figures in them	-	script	Documents each year, by how Gates figures in them
+1	fan.name	fixed	Bill Gates	-	script	Bill Gates
+1	fan.atleast	fixed	at least	-	script	at least
+1	fan.total	number	901	c-total	value	901
+1	fan.docs	fixed	documents	-	script	documents
+1	fan.br.subj	fixed	What the pages record	-	script	What the pages record
+1	fan.br.subj2.p1	fixed	documents by subject, among the 	-	script	documents by subject, among the 
+1	fan.br.subj2.n	number	901	c-total	value	901
+1	fan.br.subj2.p2	fixed	; one document can carry several	-	script	; one document can carry several
+1	fan.br.names	fixed	Who the pages name	-	script	Who the pages name
+1	fan.br.names2.p1	fixed	documents among the 	-	script	documents among the 
+1	fan.br.names2.n	number	901	c-total	value	901
+1	fan.br.names2.p2	fixed	 in which each appears as a party or in a recorded fact; full names as printed; Bill Gates and Jeffrey Epstein themselves left out	-	script	 in which each appears as a party or in a recorded fact; full names as printed; Bill Gates and Jeffrey Epstein themselves left out
+1	fan.h.subj	fixed	SUBJECTS	-	script	SUBJECTS
+1	fan.h.names	fixed	NAMES	-	script	NAMES
+1	c-subject-statement.label	subject	statement	c-subject-statement	label	statement
+1	c-subject-statement.value	number	332	c-subject-statement	value	332
+1	c-subject-meeting.label	subject	meeting	c-subject-meeting	label	meeting
+1	c-subject-meeting.value	number	287	c-subject-meeting	value	287
+1	c-subject-request.label	subject	request	c-subject-request	label	request
+1	c-subject-request.value	number	211	c-subject-request	value	211
+1	c-subject-other.label	subject	other	c-subject-other	label	other
+1	c-subject-other.value	number	167	c-subject-other	value	167
+1	c-subject-meal.label	subject	meal	c-subject-meal	label	meal
+1	c-subject-meal.value	number	152	c-subject-meal	value	152
+1	c-subject-advice.label	subject	advice	c-subject-advice	label	advice
+1	c-subject-advice.value	number	138	c-subject-advice	value	138
+1	c-subject-scheduling.label	subject	scheduling	c-subject-scheduling	label	scheduling
+1	c-subject-scheduling.value	number	135	c-subject-scheduling	value	135
+1	c-subject-travel.label	subject	travel	c-subject-travel	label	travel
+1	c-subject-travel.value	number	121	c-subject-travel	value	121
+1	c-subject-call.label	subject	call	c-subject-call	label	call
+1	c-subject-call.value	number	103	c-subject-call	value	103
+1	c-subject-introduction.label	subject	introduction	c-subject-introduction	label	introduction
+1	c-subject-introduction.value	number	65	c-subject-introduction	value	65
+1	c-subject-daf.label	subject	donor-advised fund (DAF)	c-subject-daf	label	donor-advised fund (DAF)
+1	c-subject-daf.value	number	57	c-subject-daf	value	57
+1	c-subject-payment.label	subject	payment	c-subject-payment	label	payment
+1	c-subject-payment.value	number	50	c-subject-payment	value	50
+1	c-subject-stay.label	subject	stay	c-subject-stay	label	stay
+1	c-subject-stay.value	number	18	c-subject-stay	value	18
+1	c-subject-gift.label	subject	gift	c-subject-gift	label	gift
+1	c-subject-gift.value	number	16	c-subject-gift	value	16
+1	c-name-nm-cohen-larry.label	name	Larry Cohen	c-name-nm-cohen-larry	label	Larry Cohen
+1	c-name-nm-cohen-larry.value	number	191	c-name-nm-cohen-larry	value	191
+1	c-name-nm-boris-nikolic.label	name	Boris Nikolic	c-name-nm-boris-nikolic	label	Boris Nikolic
+1	c-name-nm-boris-nikolic.value	number	168	c-name-nm-boris-nikolic	value	168
+1	c-name-nm-groff-lesley.label	name	Lesley Groff	c-name-nm-groff-lesley	label	Lesley Groff
+1	c-name-nm-groff-lesley.value	number	127	c-name-nm-groff-lesley	value	127
+1	c-name-nm-jes-staley.label	name	Jes Staley	c-name-nm-jes-staley	label	Jes Staley
+1	c-name-nm-jes-staley.value	number	53	c-name-nm-jes-staley	value	53
+1	c-name-nm-larry-summers.label	name	Larry Summers	c-name-nm-larry-summers	label	Larry Summers
+1	c-name-nm-larry-summers.value	number	31	c-name-nm-larry-summers	value	31
+1	c-name-nm-fontanilla-lyn.label	name	Lyn fontanilla	c-name-nm-fontanilla-lyn	label	Lyn fontanilla
+1	c-name-nm-fontanilla-lyn.value	number	24	c-name-nm-fontanilla-lyn	value	24
+1	c-name-nm-fontanilla-jojo.label	name	Jojo fontanilla	c-name-nm-fontanilla-jojo	label	Jojo fontanilla
+1	c-name-nm-fontanilla-jojo.value	number	23	c-name-nm-fontanilla-jojo	value	23
+1	c-name-nm-larsen-rod-terje.label	name	Terje Rod-Larsen	c-name-nm-larsen-rod-terje	label	Terje Rod-Larsen
+1	c-name-nm-larsen-rod-terje.value	number	20	c-name-nm-larsen-rod-terje	value	20
+1	c-name-nm-kathy-ruemmler.label	name	Kathy Ruemmler	c-name-nm-kathy-ruemmler	label	Kathy Ruemmler
+1	c-name-nm-kathy-ruemmler.value	number	19	c-name-nm-kathy-ruemmler	value	19
+1	c-name-nm-hoffman-reid.label	name	Reid Hoffman	c-name-nm-hoffman-reid	label	Reid Hoffman
+1	c-name-nm-hoffman-reid.value	number	19	c-name-nm-hoffman-reid	value	19
+1	c-name-nm-barnett-rich.label	name	Rich Barnett	c-name-nm-barnett-rich	label	Rich Barnett
+1	c-name-nm-barnett-rich.value	number	18	c-name-nm-barnett-rich	value	18
+1	c-name-nm-pritzker-tom.label	name	Tom Pritzker	c-name-nm-pritzker-tom	label	Tom Pritzker
+1	c-name-nm-pritzker-tom.value	number	16	c-name-nm-pritzker-tom	value	16
+1	c-name-nm-cramer-yeon.label	name	Yeon Cramer	c-name-nm-cramer-yeon	label	Yeon Cramer
+1	c-name-nm-cramer-yeon.value	number	16	c-name-nm-cramer-yeon	value	16
+1	c-name-nm-harris-josh.label	name	Josh Harris	c-name-nm-harris-josh	label	Josh Harris
+1	c-name-nm-harris-josh.value	number	15	c-name-nm-harris-josh	value	15
+1	c-name-nm-larry-visoski.label	name	Larry Visoski	c-name-nm-larry-visoski	label	Larry Visoski
+1	c-name-nm-larry-visoski.value	number	15	c-name-nm-larry-visoski	value	15
+1	c-name-nm-ito-joi.label	name	Joi Ito	c-name-nm-ito-joi	label	Joi Ito
+1	c-name-nm-ito-joi.value	number	14	c-name-nm-ito-joi	value	14
+1	c-name-nm-jiloty-lauren.label	name	Lauren Jiloty	c-name-nm-jiloty-lauren	label	Lauren Jiloty
+1	c-name-nm-jiloty-lauren.value	number	13	c-name-nm-jiloty-lauren	value	13
+1	c-name-nm-gates-melinda.label	name	Melinda Gates	c-name-nm-gates-melinda	label	Melinda Gates
+1	c-name-nm-gates-melinda.value	number	13	c-name-nm-gates-melinda	value	13
+1	c-name-nm-mandelson-peter.label	name	PETER MANDELSON	c-name-nm-mandelson-peter	label	PETER MANDELSON
+1	c-name-nm-mandelson-peter.value	number	13	c-name-nm-mandelson-peter	value	13
+1	c-name-nm-e-erdoes-mary.label	name	Erdoes, Mary E	c-name-nm-e-erdoes-mary	label	Erdoes, Mary E
+1	c-name-nm-e-erdoes-mary.value	number	12	c-name-nm-e-erdoes-mary	value	12
+1	c-name-nm-barnett-richard.label	name	Richard Barnett	c-name-nm-barnett-richard	label	Richard Barnett
+1	c-name-nm-barnett-richard.value	number	11	c-name-nm-barnett-richard	value	11
+1	c-name-nm-baron-ron.label	name	Ron Baron	c-name-nm-baron-ron	label	Ron Baron
+1	c-name-nm-baron-ron.value	number	11	c-name-nm-baron-ron	value	11
+1	c-name-nm-andrea-pfanzelter.label	name	Andrea Pfanzelter	c-name-nm-andrea-pfanzelter	label	Andrea Pfanzelter
+1	c-name-nm-andrea-pfanzelter.value	number	10	c-name-nm-andrea-pfanzelter	value	10
+1	c-name-nm-rachel-strege.label	name	Rachel Strege	c-name-nm-rachel-strege	label	Rachel Strege
+1	c-name-nm-rachel-strege.value	number	10	c-name-nm-rachel-strege	value	10
+1	c-name-nm-dubin-eva.label	name	Eva Dubin	c-name-nm-dubin-eva	label	Eva Dubin
+1	c-name-nm-dubin-eva.value	number	9	c-name-nm-dubin-eva	value	9
+1	c-name-nm-ian-osborne.label	name	Ian Osborne	c-name-nm-ian-osborne	label	Ian Osborne
+1	c-name-nm-ian-osborne.value	number	9	c-name-nm-ian-osborne	value	9
+1	c-name-nm-al-stallings.label	name	Al Stallings	c-name-nm-al-stallings	label	Al Stallings
+1	c-name-nm-al-stallings.value	number	8	c-name-nm-al-stallings	value	8
+1	c-name-nm-derby-francis.label	name	Francis Derby	c-name-nm-derby-francis	label	Francis Derby
+1	c-name-nm-derby-francis.value	number	8	c-name-nm-derby-francis	value	8
+1	c-name-nm-lowell-wood.label	name	Lowell Wood	c-name-nm-lowell-wood	label	Lowell Wood
+1	c-name-nm-lowell-wood.value	number	8	c-name-nm-lowell-wood	value	8
+1	c-name-nm-karyna-shuliak.label	name	Karyna Shuliak	c-name-nm-karyna-shuliak	label	Karyna Shuliak
+1	c-name-nm-karyna-shuliak.value	number	7	c-name-nm-karyna-shuliak	value	7
+1	c-name-nm-landon-thomas.label	name	Landon Thomas	c-name-nm-landon-thomas	label	Landon Thomas
+1	c-name-nm-landon-thomas.value	number	7	c-name-nm-landon-thomas	value	7
+1	c-name-nm-mark-tollison.label	name	Mark Tollison	c-name-nm-mark-tollison	label	Mark Tollison
+1	c-name-nm-mark-tollison.value	number	7	c-name-nm-mark-tollison	value	7
+1	c-name-nm-larson-michael.label	name	Michael Larson	c-name-nm-larson-michael	label	Michael Larson
+1	c-name-nm-larson-michael.value	number	7	c-name-nm-larson-michael	value	7
+1	c-name-nm-michael-wolff.label	name	Michael Wolff	c-name-nm-michael-wolff	label	Michael Wolff
+1	c-name-nm-michael-wolff.value	number	7	c-name-nm-michael-wolff	value	7
+1	c-name-nm-hassan-nasra.label	name	Nasra Hassan	c-name-nm-hassan-nasra	label	Nasra Hassan
+1	c-name-nm-hassan-nasra.value	number	7	c-name-nm-hassan-nasra	value	7
+1	c-name-nm-peggy-siegal.label	name	Peggy Siegal	c-name-nm-peggy-siegal	label	Peggy Siegal
+1	c-name-nm-peggy-siegal.value	number	7	c-name-nm-peggy-siegal	value	7
+1	c-name-nm-robert-rosen.label	name	Robert Rosen	c-name-nm-robert-rosen	label	Robert Rosen
+1	c-name-nm-robert-rosen.value	number	7	c-name-nm-robert-rosen	value	7
+1	c-name-nm-kemp-walter.label	name	Walter Kemp	c-name-nm-kemp-walter	label	Walter Kemp
+1	c-name-nm-kemp-walter.value	number	7	c-name-nm-kemp-walter	value	7
+1	c-name-nm-barak-ehud.label	name	Ehud Barak	c-name-nm-barak-ehud	label	Ehud Barak
+1	c-name-nm-barak-ehud.value	number	6	c-name-nm-barak-ehud	value	6
+1	c-name-nm-henry-rosovsky.label	name	Henry Rosovsky	c-name-nm-henry-rosovsky	label	Henry Rosovsky
+1	c-name-nm-henry-rosovsky.value	number	6	c-name-nm-henry-rosovsky	value	6
+1	c-name-nm-banasiak-janusz.label	name	Janusz Banasiak	c-name-nm-banasiak-janusz	label	Janusz Banasiak
+1	c-name-nm-banasiak-janusz.value	number	6	c-name-nm-banasiak-janusz	value	6
+1	c-name-nm-jr-landon-thomas.label	name	Landon Thomas Jr.	c-name-nm-jr-landon-thomas	label	Landon Thomas Jr.
+1	c-name-nm-jr-landon-thomas.value	number	6	c-name-nm-jr-landon-thomas	value	6
+1	c-name-nm-marilyn-valentine.label	name	Marilyn Valentine	c-name-nm-marilyn-valentine	label	Marilyn Valentine
+1	c-name-nm-marilyn-valentine.value	number	6	c-name-nm-marilyn-valentine	value	6
+1	c-name-nm-mort-zuckerman.label	name	Mort Zuckerman	c-name-nm-mort-zuckerman	label	Mort Zuckerman
+1	c-name-nm-mort-zuckerman.value	number	6	c-name-nm-mort-zuckerman	value	6
+1	c-name-nm-sinofsky-steven.label	name	Steven Sinofsky	c-name-nm-sinofsky-steven	label	Steven Sinofsky
+1	c-name-nm-sinofsky-steven.value	number	6	c-name-nm-sinofsky-steven	value	6
+1	c-name-nm-allen-woody.label	name	Woody Allen	c-name-nm-allen-woody	label	Woody Allen
+1	c-name-nm-allen-woody.value	number	6	c-name-nm-allen-woody	value	6
+1	c-name-nm-a-de-rothschild.label	name	A. de Rothschild	c-name-nm-a-de-rothschild	label	A. de Rothschild
+1	c-name-nm-a-de-rothschild.value	number	5	c-name-nm-a-de-rothschild	value	5
+1	c-name-nm-christine-turner.label	name	Christine Turner	c-name-nm-christine-turner	label	Christine Turner
+1	c-name-nm-christine-turner.value	number	5	c-name-nm-christine-turner	value	5
+1	c-name-nm-fitzgerald-gabrielle.label	name	Gabrielle Fitzgerald	c-name-nm-fitzgerald-gabrielle	label	Gabrielle Fitzgerald
+1	c-name-nm-fitzgerald-gabrielle.value	number	5	c-name-nm-fitzgerald-gabrielle	value	5
+1	c-name-nm-bach-joscha.label	name	Joscha Bach	c-name-nm-bach-joscha	label	Joscha Bach
+1	c-name-nm-bach-joscha.value	number	5	c-name-nm-bach-joscha	value	5
+1	c-name-nm-black-leon.label	name	Leon Black	c-name-nm-black-leon	label	Leon Black
+1	c-name-nm-black-leon.value	number	5	c-name-nm-black-leon	value	5
+1	c-name-nm-lisa-summers.label	name	Lisa Summers	c-name-nm-lisa-summers	label	Lisa Summers
+1	c-name-nm-lisa-summers.value	number	5	c-name-nm-lisa-summers	value	5
+1	c-name-nm-f-gates-melinda.label	name	Melinda F. Gates	c-name-nm-f-gates-melinda	label	Melinda F. Gates
+1	c-name-nm-f-gates-melinda.value	number	5	c-name-nm-f-gates-melinda	value	5
+1	c-name-nm-cruz-dela-merwin.label	name	merwin dela cruz	c-name-nm-cruz-dela-merwin	label	merwin dela cruz
+1	c-name-nm-cruz-dela-merwin.value	number	5	c-name-nm-cruz-dela-merwin	value	5
+1	c-name-nm-myhrvold-nathan.label	name	Nathan Myhrvold	c-name-nm-myhrvold-nathan	label	Nathan Myhrvold
+1	c-name-nm-myhrvold-nathan.value	number	5	c-name-nm-myhrvold-nathan	value	5
+1	small.n	number	26	-	count of small-tier name rows	26
+1	small.p1	fixed	 more names, each in 	-	script	 more names, each in 
+1	small.lo	number	5	-	min value of small-tier rows	5
+1	small.p2	fixed	 to 	-	script	 to 
+1	small.hi	number	7	-	max value of small-tier rows	7
+1	small.p3	fixed	 documents:	-	script	 documents:
+1	rest.p0	fixed	and 	-	script	and 
+1	rest.n	number	286	c-names_rest	value	286
+1	rest.p1	label	 more full names in fewer documents, listed in the table	c-names_rest	label	 more full names in fewer documents, listed in the table
+1	unres.n	number	435	c-names_unresolved	value	435
+1	unres.p1	label	 documents that name someone by one word only (not counted to a person)	c-names_unresolved	label	 documents that name someone by one word only (not counted to a person)
+1	foot.floor	fixed	The headline, the years, the subjects and the names are floors: at least this many. The documents the earlier files set aside have not yet been read from the page.	-	script	The headline, the years, the subjects and the names are floors: at least this many. The documents the earlier files set aside have not yet been read from the page.
+1	foot.count	fixed	Each document is counted once, in the year it prints; under every subject its pages record, so subjects add up to more than the total. Names as the pages print them, merged only where two printings are proven to be one person; nothing under a redaction bar.	-	script	Each document is counted once, in the year it prints; under every subject its pages record, so subjects add up to more than the total. Names as the pages print them, merged only where two printings are proven to be one person; nothing under a redaction bar.
+1	foot.rest.p0	fixed	Also among the 2,424 documents: 	c-meta-universe_documents	value	2424
+1	foot.rest.named_in_passing	number	216	c-rest-named_in_passing	value	216
+1	foot.rest.named_in_passing.w	fixed	 name Gates in passing (below the line); 	-	script	 name Gates in passing (below the line); 
+1	foot.rest.first_name_or_initials	number	384	c-rest-first_name_or_initials	value	384
+1	foot.rest.first_name_or_initials.w	fixed	 print only a first name, initials or a handle that both readers took for him (the lighter band below the line); 	-	script	 print only a first name, initials or a handle that both readers took for him (the lighter band below the line); 
+1	foot.rest.foundation_or_companies_only	number	215	c-rest-foundation_or_companies_only	value	215
+1	foot.rest.foundation_or_companies_only.w	fixed	 name only his foundation or companies; 	-	script	 name only his foundation or companies; 
+1	foot.rest.other_person_named_gates	number	5	c-rest-other_person_named_gates	value	5
+1	foot.rest.other_person_named_gates.w	fixed	 name another person called Gates; 	-	script	 name another person called Gates; 
+1	foot.rest.not_there	number	670	c-rest-not_there	value	670
+1	foot.rest.not_there.w	fixed	 do not name him; 	-	script	 do not name him; 
+1	foot.left.n	number	33	-	left_out_flagged+left_out_open	23+10
+1	foot.left.w1	fixed	 are left out: 	-	script	 are left out: 
+1	foot.left.flagged	number	23	c-meta-left_out_flagged	value	23
+1	foot.left.w2	fixed	 flagged for a victim, a minor or explicit content, and 	-	script	 flagged for a victim, a minor or explicit content, and 
+1	foot.left.open	number	10	c-meta-left_out_open	value	10
+1	foot.left.w3	fixed	 with a detail the two readings could not settle.	-	script	 with a detail the two readings could not settle.
+1	foot.pairs.p0	fixed	Names that may be one person, counted apart: 	-	script	Names that may be one person, counted apart: 
+1	foot.pairs.0.a.label	name	Rich Barnett	c-name-nm-barnett-rich	label	Rich Barnett
+1	foot.pairs.0.and	fixed	 and 	-	script	 and 
+1	foot.pairs.0.b.label	name	Richard Barnett	c-name-nm-barnett-richard	label	Richard Barnett
+1	foot.pairs.0.sep	fixed	; 	-	script	; 
+1	foot.pairs.1.a.label	name	Melinda Gates	c-name-nm-gates-melinda	label	Melinda Gates
+1	foot.pairs.1.and	fixed	 and 	-	script	 and 
+1	foot.pairs.1.b.label	name	Melinda F. Gates	c-name-nm-f-gates-melinda	label	Melinda F. Gates
+1	foot.pairs.1.sep	fixed	; 	-	script	; 
+1	foot.pairs.2.a.label	name	Landon Thomas	c-name-nm-landon-thomas	label	Landon Thomas
+1	foot.pairs.2.and	fixed	 and 	-	script	 and 
+1	foot.pairs.2.b.label	name	Landon Thomas Jr.	c-name-nm-jr-landon-thomas	label	Landon Thomas Jr.
+1	foot.fni	fixed	"The lighter band below the line, beside named in passing: documents in which no page prints the name Gates. Two readers each took a ""Bill"", a ""BG"" or a handle in them for him. They are outside every count in the headline and above the line."	-	script: FNI_FOOT	first_name_or_initials
+1	foot.src	sources	Source: U.S. Justice Department, Epstein releases (document numbers in the table).	-	script	Source: U.S. Justice Department, Epstein releases (document numbers in the table).

@@ -1,0 +1,11 @@
+total 901 {'sent_by_gates': 20, 'carries_his_message': 38, 'sent_to_gates': 194, 'carries_message_to_him': 68, 'written_about': 581}
+below the line and outside: {'named_in_passing': 216, 'first_name_or_initials': 384, 'not_there': 670, 'foundation_or_companies_only': 215, 'other_person_named_gates': 5}
+left out: open 10 flagged 23 | universe 2424 | scope headline_roles
+detail: {'handle': 84, 'first_name_and_melinda': 38, 'first_name': 227, 'initials': 21, 'none_found': 14}
+year totals: 2009 9; 2010 36; 2011 105; 2012 78; 2013 313; 2014 256; 2015 21; 2016 8; 2017 37; 2018 3; 2019 12; 2020 3; 2021 2; 2023 1; 2025 1; none 16
+subjects: statement 332; meeting 287; request 211; other 167; meal 152; advice 138; scheduling 135; travel 121; call 103; introduction 65; daf 57; payment 50; stay 18; gift 16
+names: drawn 55 leaf 29 small 26 | names_rest 286 | names_unresolved 435
+leaves: Larry Cohen 191; Boris Nikolic 168; Lesley Groff 127; Jes Staley 53; Larry Summers 31; Lyn fontanilla 24; Jojo fontanilla 23; Terje Rod-Larsen 20; Reid Hoffman 19; Kathy Ruemmler 19; Rich Barnett 18; Yeon Cramer 16; Tom Pritzker 16; Josh Harris 15; Larry Visoski 15; Joi Ito 14; Melinda Gates 13; Lauren Jiloty 13; PETER MANDELSON 13; Erdoes, Mary E 12; Richard Barnett 11; Ron Baron 11; Andrea Pfanzelter 10; Rachel Strege 10; Eva Dubin 9; Ian Osborne 9; Al Stallings 8; Francis Derby 8; Lowell Wood 8
+small: Nasra Hassan 7; Karyna Shuliak 7; Walter Kemp 7; Landon Thomas 7; Michael Larson 7; Mark Tollison 7; Michael Wolff 7; Peggy Siegal 7; Robert Rosen 7; Woody Allen 6; Janusz Banasiak 6; Ehud Barak 6; Henry Rosovsky 6; Landon Thomas Jr. 6; Marilyn Valentine 6; Mort Zuckerman 6; Steven Sinofsky 6; A. de Rothschild 5; Joscha Bach 5; Leon Black 5; Christine Turner 5; merwin dela cruz 5; Melinda F. Gates 5; Gabrielle Fitzgerald 5; Lisa Summers 5; Nathan Myhrvold 5
+linked pairs among drawn names: [('Rich Barnett', 'Richard Barnett'), ('Melinda F. Gates', 'Melinda Gates'), ('Landon Thomas Jr.', 'Landon Thomas')]
+DIFFERENCES: none

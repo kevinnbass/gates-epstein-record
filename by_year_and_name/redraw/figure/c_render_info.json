@@ -1,0 +1,78 @@
+[
+ {
+  "W": 2400,
+  "H": 4040,
+  "height": 4040,
+  "n_elements": 270,
+  "stray": [],
+  "overflow_rows": [],
+  "outside": [],
+  "overlaps": [],
+  "band": [],
+  "notin": [],
+  "invisible": [],
+  "boxes": {},
+  "fonts": [],
+  "measures": {
+   "inner": {
+    "x": 64,
+    "y": 44,
+    "width": 2272,
+    "height": 3690.3125,
+    "top": 44,
+    "right": 2336,
+    "bottom": 3734.3125,
+    "left": 64
+   },
+   "cols": null,
+   "foot": {
+    "x": 64,
+    "y": 3764.5,
+    "width": 2272,
+    "height": 251.5,
+    "top": 3764.5,
+    "right": 2336,
+    "bottom": 4016,
+    "left": 64
+   },
+   "fan": {
+    "x": 95,
+    "y": 1290.3125,
+    "width": 2210,
+    "height": 2421,
+    "top": 1290.3125,
+    "right": 2305,
+    "bottom": 3711.3125,
+    "left": 95
+   },
+   "sl": {
+    "x": 1095,
+    "y": 3434.109375,
+    "width": 1180,
+    "height": 155.390625,
+    "top": 3434.109375,
+    "right": 2275,
+    "bottom": 3589.5,
+    "left": 1095
+   },
+   "sh": {
+    "x": 1095,
+    "y": 3392.3125,
+    "width": 1180,
+    "height": 33.796875,
+    "top": 3392.3125,
+    "right": 2275,
+    "bottom": 3426.109375,
+    "left": 1095
+   }
+  },
+  "files": [
+   "figure/c.png",
+   "figure/c_1600.png",
+   "figure/c_1200.png",
+   "figure/c_560.png"
+  ],
+  "browser": "system chrome",
+  "image": 1
+ }
+]
