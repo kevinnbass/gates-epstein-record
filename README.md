@@ -21,9 +21,10 @@ detail the two readings could not settle.
 |---|---|---|
 | [`by_year_and_name/`](by_year_and_name/) | The documents by year, then by subject and name | at least 901 documents, counted by year, subject and name |
 | [`dec_3_2013/`](dec_3_2013/) | December 3, 2013: three released documents, one day | three documents in their own words; it counts nothing |
+| [`every_meeting_by_date/`](every_meeting_by_date/) | Every meeting by date | a meeting, meal, call, trip or stay for Bill Gates, held, set or proposed, on at least 64 different days; on at least 35 further days a message plans or proposes one and names no day for it |
 
 Each folder holds its figure, the table the figure is drawn from and the files that draw it again.
-`by_year_and_name/` also holds a program that recounts every number on its figure.
+`by_year_and_name/` and `every_meeting_by_date/` also hold a program that recounts every number on their figure.
 
 ## Finding a document
 

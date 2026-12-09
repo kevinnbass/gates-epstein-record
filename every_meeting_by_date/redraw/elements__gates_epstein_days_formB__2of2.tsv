@@ -1,0 +1,372 @@
+image	eid	kind	text	mark_id	source_column	source_value
+2	kicker	fixed	Bill Gates and Jeffrey Epstein · the days in the released pages · 2 of 2	-	script+image	2 of 2
+2	days.p0	fixed	The released pages put a meeting, meal, call, trip or stay for Bill Gates, held, set or proposed, on at least 	-	script	The released pages put a meeting, meal, call, trip or stay for Bill Gates, held, set or proposed, on at least 
+2	days.dt	number	64	fig_b_days.tsv:different_days_of_thing	value	64
+2	days.p1	fixed	 different days; on at least 	-	script	 different days; on at least 
+2	days.dte	number	35	fig_b_days.tsv:different_days_of_thing_epstein_party	value	35
+2	days.p2	fixed	 of them the pages make Epstein a party.	-	script	 of them the pages make Epstein a party.
+2	held.p0	fixed	A page reports one of them held on at least 	-	script	A page reports one of them held on at least 
+2	held.h	number	19	fig_b_days.tsv:different_days_reported_held_of_thing	value	19
+2	held.p1	fixed	 of those days, on at least 	-	script	 of those days, on at least 
+2	held.he	number	8	fig_b_days.tsv:different_days_reported_held_with_epstein_of_thing	value	8
+2	held.p2	fixed	 with Epstein at it.	-	script	 with Epstein at it.
+2	msg.p0	fixed	On at least 	-	script	On at least 
+2	msg.dm	number	35	fig_b_days.tsv:different_days_of_message_only	value	35
+2	msg.p1	fixed	 further days a message plans or proposes one and the page names no day for it; on at least 	-	script	 further days a message plans or proposes one and the page names no day for it; on at least 
+2	msg.dme	number	31	fig_b_days.tsv:different_days_of_message_only_epstein_party	value	31
+2	msg.p2	fixed	 of them the message makes Epstein a party.	-	script	 of them the message makes Epstein a party.
+2	sub.p1	fixed	Counted in the 2,424 released documents that this project's earlier Gates files cite. 	b-meta-universe_documents	value	2424
+2	sub.state	state	Read twice from the page images, differences settled.	b-meta-state	value	checked
+2	sub.mo.p1	fixed	At least 	-	script	At least 
+2	sub.monthonly	number	9	-	date_precision (drawn rows dated to a month or a year, counted)	9
+2	sub.mo.p2	fixed	 more drawn marks are dated only to a month, with no day-dated mark in it; they are outside the count of days.	-	script	 more drawn marks are dated only to a month, with no day-dated mark in it; they are outside the count of days.
+2	legend.reported_held	legend	reported held: a page reports it held or under way	-	script	reported held: a page reports it held or under way
+2	legend.set	legend	set: a page has it arranged	-	script	set: a page has it arranged
+2	legend.proposed	legend	proposed: a page proposes it	-	script	proposed: a page proposes it
+2	legend.called_off	legend	called off: a page calls it off	-	script	called off: a page calls it off
+2	legend.party.yes	legend	filled: the pages make Epstein a party to it (one reported held: they put him at it)	-	script	filled: the pages make Epstein a party to it (one reported held: they put him at it)
+2	legend.party.not_stated	legend	hollow: they do not	-	script	hollow: they do not
+2	legend.italic	legend	italic: place as printed; full names only, first names counted	-	script	italic: place as printed; full names only, first names counted
+2	axis.2009	axis	2009	-	year range of rows and statements	2009
+2	axis.2010	axis	2010	-	year range of rows and statements	2010
+2	axis.2011	axis	2011	-	year range of rows and statements	2011
+2	axis.2012	axis	2012	-	year range of rows and statements	2012
+2	axis.2013	axis	2013	-	year range of rows and statements	2013
+2	axis.2014	axis	2014	-	year range of rows and statements	2014
+2	axis.2015	axis	2015	-	year range of rows and statements	2015
+2	axis.2016	axis	2016	-	year range of rows and statements	2016
+2	axis.2017	axis	2017	-	year range of rows and statements	2017
+2	axis.2018	axis	2018	-	year range of rows and statements	2018
+2	axis.2019	axis	2019	-	year range of rows and statements	2019
+2	strip.label	fixed	Each dot on the strip is one mark in its month; each row below is one day (or one mark dated only to a month), its dots side by side.	-	script	Each dot on the strip is one mark in its month; each row below is one day (or one mark dated only to a month), its dots side by side.
+2	period.page_day.kind	fixed	Days the pages put one on:	-	script	Days the pages put one on:
+2	period.page_day.label	period	Feb. 2015 to Sept. 2017	-	dates of the page_day rows on this image	Feb. 2015 to Sept. 2017
+2	period.page_day.nos	number	Rows 61 to 64 of 108	-	day rows (counted)	61|64|108
+2	period.message_only.kind	fixed	Further days:	-	script	Further days:
+2	period.message_only.label	period	April 2010 to Jan. 2019	-	dates of the message_only rows on this image	April 2010 to Jan. 2019
+2	period.message_only.nos	number	Rows 65 to 99 of 108	-	day rows (counted)	65|99|108
+2	period.month.kind	fixed	Dated to a month:	-	script	Dated to a month:
+2	period.month.label	period	Nov. 2009 to Aug. 2017	-	dates of the month rows on this image	Nov. 2009 to Aug. 2017
+2	period.month.nos	number	Rows 100 to 108 of 108	-	day rows (counted)	100|108|108
+2	day-2015-02-18.seq	seq	61	day-2015-02-18	day row number	61
+2	day-2015-02-18.date	date	Feb. 18, 2015	day-2015-02-18	date+date_precision	2015-02-18|day
+2	day-2015-02-18.basis	date_basis	rel.	day-2015-02-18	date_basis (every mark)	derived
+2	day-2015-02-18.kinds	kind	Meeting	day-2015-02-18	kind (the day's marks, each once)	meeting
+2	day-2015-02-18.place	place	seatle	day-2015-02-18	place_as_printed (merged)	seatle
+2	day-2015-02-18.more	more	+2 more	day-2015-02-18	people_as_printed (merged)	2
+2	day-2015-02-18.docs	docs	1 doc	day-2015-02-18	documents (the day's marks, each document once)	1
+2	day-2015-06-07.seq	seq	62	day-2015-06-07	day row number	62
+2	day-2015-06-07.date	date	June 7, 2015	day-2015-06-07	date+date_precision	2015-06-07|day
+2	day-2015-06-07.basis	date_basis	rel.	day-2015-06-07	date_basis (every mark)	derived
+2	day-2015-06-07.kinds	kind	Meeting	day-2015-06-07	kind (the day's marks, each once)	meeting
+2	day-2015-06-07.place	place	ny	day-2015-06-07	place_as_printed (merged)	ny
+2	day-2015-06-07.docs	docs	1 doc	day-2015-06-07	documents (the day's marks, each document once)	1
+2	day-2017-02-18.seq	seq	63	day-2017-02-18	day row number	63
+2	day-2017-02-18.date	date	Feb. 18, 2017	day-2017-02-18	date+date_precision	2017-02-18|day
+2	day-2017-02-18.kinds	kind	Travel	day-2017-02-18	kind (the day's marks, each once)	travel
+2	day-2017-02-18.place	place	munich	day-2017-02-18	place_as_printed (merged)	munich
+2	day-2017-02-18.docs	docs	1 doc	day-2017-02-18	documents (the day's marks, each document once)	1
+2	day-2017-09-29.seq	seq	64	day-2017-09-29	day row number	64
+2	day-2017-09-29.date	date	Sept. 29, 2017	day-2017-09-29	date+date_precision	2017-09-29|day
+2	day-2017-09-29.basis	date_basis	rel.	day-2017-09-29	date_basis (every mark)	derived
+2	day-2017-09-29.kinds	kind	Meeting	day-2017-09-29	kind (the day's marks, each once)	meeting
+2	day-2017-09-29.people	people	Larry Cohen	day-2017-09-29	people_as_printed (merged)	Larry Cohen
+2	day-2017-09-29.docs	docs	1 doc	day-2017-09-29	documents (the day's marks, each document once)	1
+2	head-message_only-1.text	fixed	Further days: a message of that day plans or	-	script	BLOCK_HEADS_R15
+2	head-message_only-2.text	fixed	proposes one, and the page names no day for it.	-	script	BLOCK_HEADS_R15
+2	day-2010-04-04.seq	seq	65	day-2010-04-04	day row number	65
+2	day-2010-04-04.date	date	April 4, 2010	day-2010-04-04	date+date_precision	2010-04-04|day
+2	day-2010-04-04.basis	date_basis	doc. dated	day-2010-04-04	date_basis (every mark)	document_date
+2	day-2010-04-04.kinds	kind	Meal	day-2010-04-04	kind (the day's marks, each once)	meal
+2	day-2010-04-04.people	people	Jes Staley	day-2010-04-04	people_as_printed (merged)	Jes Staley
+2	day-2010-04-04.docs	docs	1 doc	day-2010-04-04	documents (the day's marks, each document once)	1
+2	day-2011-02-05.seq	seq	66	day-2011-02-05	day row number	66
+2	day-2011-02-05.date	date	Feb. 5, 2011	day-2011-02-05	date+date_precision	2011-02-05|day
+2	day-2011-02-05.basis	date_basis	doc. dated	day-2011-02-05	date_basis (every mark)	document_date
+2	day-2011-02-05.kinds	kind	Travel	day-2011-02-05	kind (the day's marks, each once)	travel
+2	day-2011-02-05.place	place	Seatle	day-2011-02-05	place_as_printed (merged)	Seatle
+2	day-2011-02-05.docs	docs	2 docs	day-2011-02-05	documents (the day's marks, each document once)	2
+2	day-2011-02-07.seq	seq	67	day-2011-02-07	day row number	67
+2	day-2011-02-07.date	date	Feb. 7, 2011	day-2011-02-07	date+date_precision	2011-02-07|day
+2	day-2011-02-07.basis	date_basis	doc. dated	day-2011-02-07	date_basis (every mark)	document_date
+2	day-2011-02-07.kinds	kind	Meeting	day-2011-02-07	kind (the day's marks, each once)	meeting
+2	day-2011-02-07.place	place	seatlle	day-2011-02-07	place_as_printed (merged)	seatlle
+2	day-2011-02-07.more	more	+1 more	day-2011-02-07	people_as_printed (merged)	1
+2	day-2011-02-07.docs	docs	1 doc	day-2011-02-07	documents (the day's marks, each document once)	1
+2	day-2011-02-15.seq	seq	68	day-2011-02-15	day row number	68
+2	day-2011-02-15.date	date	Feb. 15, 2011	day-2011-02-15	date+date_precision	2011-02-15|day
+2	day-2011-02-15.basis	date_basis	doc. dated	day-2011-02-15	date_basis (every mark)	document_date
+2	day-2011-02-15.kinds	kind	Meeting	day-2011-02-15	kind (the day's marks, each once)	meeting
+2	day-2011-02-15.place	place	TED	day-2011-02-15	place_as_printed (merged)	TED
+2	day-2011-02-15.docs	docs	1 doc	day-2011-02-15	documents (the day's marks, each document once)	1
+2	day-2011-03-02.seq	seq	69	day-2011-03-02	day row number	69
+2	day-2011-03-02.date	date	March 2, 2011	day-2011-03-02	date+date_precision	2011-03-02|day
+2	day-2011-03-02.basis	date_basis	doc. dated	day-2011-03-02	date_basis (every mark)	document_date
+2	day-2011-03-02.kinds	kind	Meal	day-2011-03-02	kind (the day's marks, each once)	meal
+2	day-2011-03-02.people	people	Pritzker, Tom	day-2011-03-02	people_as_printed (merged)	Pritzker, Tom
+2	day-2011-03-02.docs	docs	2 docs	day-2011-03-02	documents (the day's marks, each document once)	2
+2	day-2012-08-21.seq	seq	70	day-2012-08-21	day row number	70
+2	day-2012-08-21.date	date	Aug. 21, 2012	day-2012-08-21	date+date_precision	2012-08-21|day
+2	day-2012-08-21.basis	date_basis	doc. dated	day-2012-08-21	date_basis (every mark)	document_date
+2	day-2012-08-21.kinds	kind	Meeting	day-2012-08-21	kind (the day's marks, each once)	meeting
+2	day-2012-08-21.place	place	his house	day-2012-08-21	place_as_printed (merged)	his house
+2	day-2012-08-21.more	more	+1 more	day-2012-08-21	people_as_printed (merged)	1
+2	day-2012-08-21.docs	docs	1 doc	day-2012-08-21	documents (the day's marks, each document once)	1
+2	day-2012-09-30.seq	seq	71	day-2012-09-30	day row number	71
+2	day-2012-09-30.date	date	Sept. 30, 2012	day-2012-09-30	date+date_precision	2012-09-30|day
+2	day-2012-09-30.basis	date_basis	doc. dated	day-2012-09-30	date_basis (every mark)	document_date
+2	day-2012-09-30.kinds	kind	Meeting	day-2012-09-30	kind (the day's marks, each once)	meeting;meeting
+2	day-2012-09-30.more	more	+1 more	day-2012-09-30	people_as_printed (merged)	1
+2	day-2012-09-30.docs	docs	2 docs	day-2012-09-30	documents (the day's marks, each document once)	2
+2	day-2013-02-12.seq	seq	72	day-2013-02-12	day row number	72
+2	day-2013-02-12.date	date	Feb. 12, 2013	day-2013-02-12	date+date_precision	2013-02-12|day
+2	day-2013-02-12.basis	date_basis	doc. dated	day-2013-02-12	date_basis (every mark)	document_date
+2	day-2013-02-12.kinds	kind	Meal	day-2013-02-12	kind (the day's marks, each once)	meal
+2	day-2013-02-12.people	people	Lesley Groff	day-2013-02-12	people_as_printed (merged)	Lesley Groff;Senator George Mitchell
+2	day-2013-02-12.more	more	+1 more	day-2013-02-12	people_as_printed (merged)	1
+2	day-2013-02-12.docs	docs	1 doc	day-2013-02-12	documents (the day's marks, each document once)	1
+2	day-2013-02-24.seq	seq	73	day-2013-02-24	day row number	73
+2	day-2013-02-24.date	date	Feb. 24, 2013	day-2013-02-24	date+date_precision	2013-02-24|day
+2	day-2013-02-24.basis	date_basis	doc. dated	day-2013-02-24	date_basis (every mark)	document_date
+2	day-2013-02-24.kinds	kind	Meeting	day-2013-02-24	kind (the day's marks, each once)	meeting
+2	day-2013-02-24.people	people	Ian Osborn	day-2013-02-24	people_as_printed (merged)	Ian Osborn
+2	day-2013-02-24.docs	docs	1 doc	day-2013-02-24	documents (the day's marks, each document once)	1
+2	day-2013-02-26.seq	seq	74	day-2013-02-26	day row number	74
+2	day-2013-02-26.date	date	Feb. 26, 2013	day-2013-02-26	date+date_precision	2013-02-26|day
+2	day-2013-02-26.basis	date_basis	doc. dated	day-2013-02-26	date_basis (every mark)	document_date
+2	day-2013-02-26.kinds	kind	Meeting	day-2013-02-26	kind (the day's marks, each once)	meeting
+2	day-2013-02-26.people	people	Ian Osborne	day-2013-02-26	people_as_printed (merged)	Ian Osborne
+2	day-2013-02-26.docs	docs	1 doc	day-2013-02-26	documents (the day's marks, each document once)	1
+2	day-2013-03-17.seq	seq	75	day-2013-03-17	day row number	75
+2	day-2013-03-17.date	date	March 17, 2013	day-2013-03-17	date+date_precision	2013-03-17|day
+2	day-2013-03-17.basis	date_basis	doc. dated	day-2013-03-17	date_basis (every mark)	document_date
+2	day-2013-03-17.kinds	kind	Stay	day-2013-03-17	kind (the day's marks, each once)	stay
+2	day-2013-03-17.place	place	paris	day-2013-03-17	place_as_printed (merged)	paris
+2	day-2013-03-17.docs	docs	1 doc	day-2013-03-17	documents (the day's marks, each document once)	1
+2	day-2013-03-18.seq	seq	76	day-2013-03-18	day row number	76
+2	day-2013-03-18.date	date	March 18, 2013	day-2013-03-18	date+date_precision	2013-03-18|day
+2	day-2013-03-18.basis	date_basis	doc. dated	day-2013-03-18	date_basis (every mark)	document_date
+2	day-2013-03-18.kinds	kind	Stay	day-2013-03-18	kind (the day's marks, each once)	stay
+2	day-2013-03-18.place	place	Paris	day-2013-03-18	place_as_printed (merged)	Paris
+2	day-2013-03-18.docs	docs	1 doc	day-2013-03-18	documents (the day's marks, each document once)	1
+2	day-2013-05-29.seq	seq	77	day-2013-05-29	day row number	77
+2	day-2013-05-29.date	date	May 29, 2013	day-2013-05-29	date+date_precision	2013-05-29|day
+2	day-2013-05-29.basis	date_basis	doc. dated	day-2013-05-29	date_basis (every mark)	document_date
+2	day-2013-05-29.kinds	kind	Meeting	day-2013-05-29	kind (the day's marks, each once)	meeting
+2	day-2013-05-29.place	place	India	day-2013-05-29	place_as_printed (merged)	India
+2	day-2013-05-29.more	more	+1 more	day-2013-05-29	people_as_printed (merged)	1
+2	day-2013-05-29.docs	docs	4 docs	day-2013-05-29	documents (the day's marks, each document once)	4
+2	day-2013-07-31.seq	seq	78	day-2013-07-31	day row number	78
+2	day-2013-07-31.date	date	July 31, 2013	day-2013-07-31	date+date_precision	2013-07-31|day
+2	day-2013-07-31.basis	date_basis	doc. dated	day-2013-07-31	date_basis (every mark)	document_date
+2	day-2013-07-31.kinds	kind	Call	day-2013-07-31	kind (the day's marks, each once)	call
+2	day-2013-07-31.docs	docs	1 doc	day-2013-07-31	documents (the day's marks, each document once)	1
+2	day-2013-08-03.seq	seq	79	day-2013-08-03	day row number	79
+2	day-2013-08-03.date	date	Aug. 3, 2013	day-2013-08-03	date+date_precision	2013-08-03|day
+2	day-2013-08-03.basis	date_basis	doc. dated	day-2013-08-03	date_basis (every mark)	document_date
+2	day-2013-08-03.kinds	kind	Call	day-2013-08-03	kind (the day's marks, each once)	call
+2	day-2013-08-03.people	people	Larry Cohen	day-2013-08-03	people_as_printed (merged)	Larry Cohen
+2	day-2013-08-03.docs	docs	1 doc	day-2013-08-03	documents (the day's marks, each document once)	1
+2	day-2013-08-10.seq	seq	80	day-2013-08-10	day row number	80
+2	day-2013-08-10.date	date	Aug. 10, 2013	day-2013-08-10	date+date_precision	2013-08-10|day
+2	day-2013-08-10.basis	date_basis	doc. dated	day-2013-08-10	date_basis (every mark)	document_date
+2	day-2013-08-10.kinds	kind	Meal	day-2013-08-10	kind (the day's marks, each once)	meal;meal
+2	day-2013-08-10.place	place	New York	day-2013-08-10	place_as_printed (merged)	New York
+2	day-2013-08-10.more	more	+1 more	day-2013-08-10	people_as_printed (merged)	1
+2	day-2013-08-10.docs	docs	2 docs	day-2013-08-10	documents (the day's marks, each document once)	2
+2	day-2013-08-11.seq	seq	81	day-2013-08-11	day row number	81
+2	day-2013-08-11.date	date	Aug. 11, 2013	day-2013-08-11	date+date_precision	2013-08-11|day
+2	day-2013-08-11.basis	date_basis	doc. dated	day-2013-08-11	date_basis (every mark)	document_date
+2	day-2013-08-11.kinds	kind	Meal	day-2013-08-11	kind (the day's marks, each once)	meal
+2	day-2013-08-11.place	place	East Coast	day-2013-08-11	place_as_printed (merged)	East Coast
+2	day-2013-08-11.more	more	+1 more	day-2013-08-11	people_as_printed (merged)	1
+2	day-2013-08-11.docs	docs	2 docs	day-2013-08-11	documents (the day's marks, each document once)	2
+2	day-2013-08-13.seq	seq	82	day-2013-08-13	day row number	82
+2	day-2013-08-13.date	date	Aug. 13, 2013	day-2013-08-13	date+date_precision	2013-08-13|day
+2	day-2013-08-13.basis	date_basis	doc. dated	day-2013-08-13	date_basis (every mark)	document_date
+2	day-2013-08-13.kinds	kind	Meal	day-2013-08-13	kind (the day's marks, each once)	meal
+2	day-2013-08-13.place	place	my home	day-2013-08-13	place_as_printed (merged)	my home
+2	day-2013-08-13.docs	docs	1 doc	day-2013-08-13	documents (the day's marks, each document once)	1
+2	day-2013-08-25.seq	seq	83	day-2013-08-25	day row number	83
+2	day-2013-08-25.date	date	Aug. 25, 2013	day-2013-08-25	date+date_precision	2013-08-25|day
+2	day-2013-08-25.basis	date_basis	doc. dated	day-2013-08-25	date_basis (every mark)	document_date
+2	day-2013-08-25.kinds	kind	Meeting	day-2013-08-25	kind (the day's marks, each once)	meeting
+2	day-2013-08-25.people	people	Larry Cohen	day-2013-08-25	people_as_printed (merged)	Larry Cohen;Boris Nikolic
+2	day-2013-08-25.more	more	+1 more	day-2013-08-25	people_as_printed (merged)	1
+2	day-2013-08-25.docs	docs	2 docs	day-2013-08-25	documents (the day's marks, each document once)	2
+2	day-2013-10-09.seq	seq	84	day-2013-10-09	day row number	84
+2	day-2013-10-09.date	date	Oct. 9, 2013	day-2013-10-09	date+date_precision	2013-10-09|day
+2	day-2013-10-09.basis	date_basis	doc. dated	day-2013-10-09	date_basis (every mark)	document_date
+2	day-2013-10-09.kinds	kind	Meeting	day-2013-10-09	kind (the day's marks, each once)	meeting
+2	day-2013-10-09.place	place	ny	day-2013-10-09	place_as_printed (merged)	ny
+2	day-2013-10-09.people	people	Larry Cohen	day-2013-10-09	people_as_printed (merged)	Larry Cohen
+2	day-2013-10-09.docs	docs	1 doc	day-2013-10-09	documents (the day's marks, each document once)	1
+2	day-2014-01-07.seq	seq	85	day-2014-01-07	day row number	85
+2	day-2014-01-07.date	date	Jan. 7, 2014	day-2014-01-07	date+date_precision	2014-01-07|day
+2	day-2014-01-07.basis	date_basis	doc. dated	day-2014-01-07	date_basis (every mark)	document_date
+2	day-2014-01-07.kinds	kind	Meeting	day-2014-01-07	kind (the day's marks, each once)	meeting
+2	day-2014-01-07.place	place	island · palm beach	day-2014-01-07	place_as_printed (merged)	island;palm beach
+2	day-2014-01-07.docs	docs	1 doc	day-2014-01-07	documents (the day's marks, each document once)	1
+2	day-2014-01-11.seq	seq	86	day-2014-01-11	day row number	86
+2	day-2014-01-11.date	date	Jan. 11, 2014	day-2014-01-11	date+date_precision	2014-01-11|day
+2	day-2014-01-11.basis	date_basis	doc. dated	day-2014-01-11	date_basis (every mark)	document_date
+2	day-2014-01-11.kinds	kind	Meeting	day-2014-01-11	kind (the day's marks, each once)	meeting
+2	day-2014-01-11.place	place	davos	day-2014-01-11	place_as_printed (merged)	davos
+2	day-2014-01-11.docs	docs	1 doc	day-2014-01-11	documents (the day's marks, each document once)	1
+2	day-2014-01-16.seq	seq	87	day-2014-01-16	day row number	87
+2	day-2014-01-16.date	date	Jan. 16, 2014	day-2014-01-16	date+date_precision	2014-01-16|day
+2	day-2014-01-16.basis	date_basis	doc. dated	day-2014-01-16	date_basis (every mark)	document_date
+2	day-2014-01-16.kinds	kind	Meeting	day-2014-01-16	kind (the day's marks, each once)	meeting
+2	day-2014-01-16.place	place	TED	day-2014-01-16	place_as_printed (merged)	TED
+2	day-2014-01-16.more	more	+2 more	day-2014-01-16	people_as_printed (merged)	2
+2	day-2014-01-16.docs	docs	2 docs	day-2014-01-16	documents (the day's marks, each document once)	2
+2	day-2014-02-24.seq	seq	88	day-2014-02-24	day row number	88
+2	day-2014-02-24.date	date	Feb. 24, 2014	day-2014-02-24	date+date_precision	2014-02-24|day
+2	day-2014-02-24.basis	date_basis	doc. dated	day-2014-02-24	date_basis (every mark)	document_date
+2	day-2014-02-24.kinds	kind	Call	day-2014-02-24	kind (the day's marks, each once)	call
+2	day-2014-02-24.people	people	Larry Cohen	day-2014-02-24	people_as_printed (merged)	Larry Cohen
+2	day-2014-02-24.docs	docs	2 docs	day-2014-02-24	documents (the day's marks, each document once)	2
+2	day-2014-04-14.seq	seq	89	day-2014-04-14	day row number	89
+2	day-2014-04-14.date	date	April 14, 2014	day-2014-04-14	date+date_precision	2014-04-14|day
+2	day-2014-04-14.basis	date_basis	doc. dated	day-2014-04-14	date_basis (every mark)	document_date
+2	day-2014-04-14.kinds	kind	Call	day-2014-04-14	kind (the day's marks, each once)	call
+2	day-2014-04-14.docs	docs	1 doc	day-2014-04-14	documents (the day's marks, each document once)	1
+2	day-2014-04-30.seq	seq	90	day-2014-04-30	day row number	90
+2	day-2014-04-30.date	date	April 30, 2014	day-2014-04-30	date+date_precision	2014-04-30|day
+2	day-2014-04-30.basis	date_basis	doc. dated	day-2014-04-30	date_basis (every mark)	document_date
+2	day-2014-04-30.kinds	kind	Call	day-2014-04-30	kind (the day's marks, each once)	call
+2	day-2014-04-30.people	people	Larry Cohen	day-2014-04-30	people_as_printed (merged)	Larry Cohen
+2	day-2014-04-30.docs	docs	1 doc	day-2014-04-30	documents (the day's marks, each document once)	1
+2	day-2014-06-30.seq	seq	91	day-2014-06-30	day row number	91
+2	day-2014-06-30.date	date	June 30, 2014	day-2014-06-30	date+date_precision	2014-06-30|day
+2	day-2014-06-30.basis	date_basis	doc. dated	day-2014-06-30	date_basis (every mark)	document_date
+2	day-2014-06-30.kinds	kind	Call	day-2014-06-30	kind (the day's marks, each once)	call
+2	day-2014-06-30.docs	docs	1 doc	day-2014-06-30	documents (the day's marks, each document once)	1
+2	day-2014-07-15.seq	seq	92	day-2014-07-15	day row number	92
+2	day-2014-07-15.date	date	July 15, 2014	day-2014-07-15	date+date_precision	2014-07-15|day
+2	day-2014-07-15.basis	date_basis	doc. dated	day-2014-07-15	date_basis (every mark)	document_date
+2	day-2014-07-15.kinds	kind	Call	day-2014-07-15	kind (the day's marks, each once)	call
+2	day-2014-07-15.docs	docs	1 doc	day-2014-07-15	documents (the day's marks, each document once)	1
+2	day-2014-08-29.seq	seq	93	day-2014-08-29	day row number	93
+2	day-2014-08-29.date	date	Aug. 29, 2014	day-2014-08-29	date+date_precision	2014-08-29|day
+2	day-2014-08-29.basis	date_basis	doc. dated	day-2014-08-29	date_basis (every mark)	document_date
+2	day-2014-08-29.kinds	kind	Call	day-2014-08-29	kind (the day's marks, each once)	call
+2	day-2014-08-29.people	people	Larry Cohen	day-2014-08-29	people_as_printed (merged)	Larry Cohen
+2	day-2014-08-29.docs	docs	1 doc	day-2014-08-29	documents (the day's marks, each document once)	1
+2	day-2014-09-10.seq	seq	94	day-2014-09-10	day row number	94
+2	day-2014-09-10.date	date	Sept. 10, 2014	day-2014-09-10	date+date_precision	2014-09-10|day
+2	day-2014-09-10.basis	date_basis	doc. dated	day-2014-09-10	date_basis (every mark)	document_date
+2	day-2014-09-10.kinds	kind	Meeting	day-2014-09-10	kind (the day's marks, each once)	meeting
+2	day-2014-09-10.people	people	Larry Cohen	day-2014-09-10	people_as_printed (merged)	Larry Cohen
+2	day-2014-09-10.docs	docs	1 doc	day-2014-09-10	documents (the day's marks, each document once)	1
+2	day-2014-10-19.seq	seq	95	day-2014-10-19	day row number	95
+2	day-2014-10-19.date	date	Oct. 19, 2014	day-2014-10-19	date+date_precision	2014-10-19|day
+2	day-2014-10-19.basis	date_basis	doc. dated	day-2014-10-19	date_basis (every mark)	document_date
+2	day-2014-10-19.kinds	kind	Call	day-2014-10-19	kind (the day's marks, each once)	call
+2	day-2014-10-19.docs	docs	1 doc	day-2014-10-19	documents (the day's marks, each document once)	1
+2	day-2014-12-12.seq	seq	96	day-2014-12-12	day row number	96
+2	day-2014-12-12.date	date	Dec. 12, 2014	day-2014-12-12	date+date_precision	2014-12-12|day
+2	day-2014-12-12.basis	date_basis	doc. dated	day-2014-12-12	date_basis (every mark)	document_date
+2	day-2014-12-12.kinds	kind	Meeting	day-2014-12-12	kind (the day's marks, each once)	meeting
+2	day-2014-12-12.docs	docs	2 docs	day-2014-12-12	documents (the day's marks, each document once)	2
+2	day-2016-12-20.seq	seq	97	day-2016-12-20	day row number	97
+2	day-2016-12-20.date	date	Dec. 20, 2016	day-2016-12-20	date+date_precision	2016-12-20|day
+2	day-2016-12-20.basis	date_basis	doc. dated	day-2016-12-20	date_basis (every mark)	document_date
+2	day-2016-12-20.kinds	kind	Travel	day-2016-12-20	kind (the day's marks, each once)	travel
+2	day-2016-12-20.place	place	the island	day-2016-12-20	place_as_printed (merged)	the island
+2	day-2016-12-20.docs	docs	1 doc	day-2016-12-20	documents (the day's marks, each document once)	1
+2	day-2017-07-22.seq	seq	98	day-2017-07-22	day row number	98
+2	day-2017-07-22.date	date	July 22, 2017	day-2017-07-22	date+date_precision	2017-07-22|day
+2	day-2017-07-22.basis	date_basis	doc. dated	day-2017-07-22	date_basis (every mark)	document_date
+2	day-2017-07-22.kinds	kind	Call	day-2017-07-22	kind (the day's marks, each once)	call
+2	day-2017-07-22.people	people	Larry Cohen	day-2017-07-22	people_as_printed (merged)	Larry Cohen
+2	day-2017-07-22.docs	docs	1 doc	day-2017-07-22	documents (the day's marks, each document once)	1
+2	day-2019-01-09.seq	seq	99	day-2019-01-09	day row number	99
+2	day-2019-01-09.date	date	Jan. 9, 2019	day-2019-01-09	date+date_precision	2019-01-09|day
+2	day-2019-01-09.basis	date_basis	doc. dated	day-2019-01-09	date_basis (every mark)	document_date
+2	day-2019-01-09.kinds	kind	Meeting	day-2019-01-09	kind (the day's marks, each once)	meeting
+2	day-2019-01-09.placemore	more	+1 place	day-2019-01-09	place_as_printed (merged)	1
+2	day-2019-01-09.people	people	Larry Cohen	day-2019-01-09	people_as_printed (merged)	Larry Cohen
+2	day-2019-01-09.docs	docs	1 doc	day-2019-01-09	documents (the day's marks, each document once)	1
+2	head-month-1.text	fixed	Marks dated only to a month (outside every count of days)	-	script	BLOCK_HEADS_R15
+2	mo-b-event-E0005.seq	seq	100	mo-b-event-E0005	day row number	100
+2	mo-b-event-E0005.date	date	Nov. 2009	mo-b-event-E0005	date+date_precision	2009-11|month
+2	mo-b-event-E0005.basis	date_basis	doc. dated	mo-b-event-E0005	date_basis (every mark)	document_date
+2	mo-b-event-E0005.kinds	kind	Travel	mo-b-event-E0005	kind (the day's marks, each once)	travel
+2	mo-b-event-E0005.place	place	china	mo-b-event-E0005	place_as_printed (merged)	china
+2	mo-b-event-E0005.people	people	Jes Staley	mo-b-event-E0005	people_as_printed (merged)	Jes Staley
+2	mo-b-event-E0005.docs	docs	1 doc	mo-b-event-E0005	documents (the day's marks, each document once)	1
+2	mo-b-event-E0050.seq	seq	101	mo-b-event-E0050	day row number	101
+2	mo-b-event-E0050.date	date	Oct. 2010	mo-b-event-E0050	date+date_precision	2010-10|month
+2	mo-b-event-E0050.kinds	kind	Travel	mo-b-event-E0050	kind (the day's marks, each once)	travel
+2	mo-b-event-E0050.place	place	NY	mo-b-event-E0050	place_as_printed (merged)	NY
+2	mo-b-event-E0050.docs	docs	1 doc	mo-b-event-E0050	documents (the day's marks, each document once)	1
+2	mo-b-event-E0364.seq	seq	102	mo-b-event-E0364	day row number	102
+2	mo-b-event-E0364.date	date	Jan. 2013	mo-b-event-E0364	date+date_precision	2013-01|month
+2	mo-b-event-E0364.kinds	kind	Meeting	mo-b-event-E0364	kind (the day's marks, each once)	meeting
+2	mo-b-event-E0364.people	people	Elon Musk	mo-b-event-E0364	people_as_printed (merged)	Elon Musk
+2	mo-b-event-E0364.docs	docs	1 doc	mo-b-event-E0364	documents (the day's marks, each document once)	1
+2	mo-b-event-E0987.seq	seq	103	mo-b-event-E0987	day row number	103
+2	mo-b-event-E0987.date	date	Aug. 2015	mo-b-event-E0987	date+date_precision	2015-08|month
+2	mo-b-event-E0987.basis	date_basis	doc. dated	mo-b-event-E0987	date_basis (every mark)	document_date
+2	mo-b-event-E0987.kinds	kind	Travel	mo-b-event-E0987	kind (the day's marks, each once)	travel
+2	mo-b-event-E0987.place	place	Park City	mo-b-event-E0987	place_as_printed (merged)	Park City
+2	mo-b-event-E0987.docs	docs	1 doc	mo-b-event-E0987	documents (the day's marks, each document once)	1
+2	mo-b-event-E0988.seq	seq	104	mo-b-event-E0988	day row number	104
+2	mo-b-event-E0988.date	date	Aug. 2015	mo-b-event-E0988	date+date_precision	2015-08|month
+2	mo-b-event-E0988.basis	date_basis	rel.	mo-b-event-E0988	date_basis (every mark)	derived
+2	mo-b-event-E0988.kinds	kind	Meeting	mo-b-event-E0988	kind (the day's marks, each once)	meeting
+2	mo-b-event-E0988.docs	docs	1 doc	mo-b-event-E0988	documents (the day's marks, each document once)	1
+2	mo-b-event-E0989.seq	seq	105	mo-b-event-E0989	day row number	105
+2	mo-b-event-E0989.date	date	Aug. 2015	mo-b-event-E0989	date+date_precision	2015-08|month
+2	mo-b-event-E0989.basis	date_basis	rel.	mo-b-event-E0989	date_basis (every mark)	derived
+2	mo-b-event-E0989.kinds	kind	Meeting	mo-b-event-E0989	kind (the day's marks, each once)	meeting
+2	mo-b-event-E0989.docs	docs	1 doc	mo-b-event-E0989	documents (the day's marks, each document once)	1
+2	mo-b-event-E1002.seq	seq	106	mo-b-event-E1002	day row number	106
+2	mo-b-event-E1002.date	date	April 2017	mo-b-event-E1002	date+date_precision	2017-04|month
+2	mo-b-event-E1002.kinds	kind	Meeting	mo-b-event-E1002	kind (the day's marks, each once)	meeting
+2	mo-b-event-E1002.more	more	+3 more	mo-b-event-E1002	people_as_printed (merged)	3
+2	mo-b-event-E1002.docs	docs	1 doc	mo-b-event-E1002	documents (the day's marks, each document once)	1
+2	mo-b-event-E1020.seq	seq	107	mo-b-event-E1020	day row number	107
+2	mo-b-event-E1020.date	date	Aug. 2017	mo-b-event-E1020	date+date_precision	2017-08|month
+2	mo-b-event-E1020.basis	date_basis	rel.	mo-b-event-E1020	date_basis (every mark)	derived
+2	mo-b-event-E1020.kinds	kind	Meeting	mo-b-event-E1020	kind (the day's marks, each once)	meeting
+2	mo-b-event-E1020.people	people	Joichi Ito	mo-b-event-E1020	people_as_printed (merged)	Joichi Ito
+2	mo-b-event-E1020.docs	docs	1 doc	mo-b-event-E1020	documents (the day's marks, each document once)	1
+2	mo-b-event-E1022.seq	seq	108	mo-b-event-E1022	day row number	108
+2	mo-b-event-E1022.date	date	Aug. 2017	mo-b-event-E1022	date+date_precision	2017-08|month
+2	mo-b-event-E1022.basis	date_basis	rel.	mo-b-event-E1022	date_basis (every mark)	derived
+2	mo-b-event-E1022.kinds	kind	Meeting	mo-b-event-E1022	kind (the day's marks, each once)	meeting
+2	mo-b-event-E1022.people	people	Joichi Ito	mo-b-event-E1022	people_as_printed (merged)	Joichi Ito
+2	mo-b-event-E1022.docs	docs	1 doc	mo-b-event-E1022	documents (the day's marks, each document once)	1
+2	foot.floor	fixed	Every count is a floor: at least this many.	-	script	Every count is a floor: at least this many.
+2	foot.unit	fixed	Events as the Epstein project groups them (its events table): one dot each, in one row a day; an event dated only to a month has a row of its own. A day is drawn only where a page names Gates as a party to the thing.	b-meta-unit	value	events
+2	foot.notparty	number	483	b-count-gates_not_party_not_drawn	value	483
+2	foot.np.p2	fixed	 more events in which no page names Gates as a party are not drawn.	-	script	 more events in which no page names Gates as a party are not drawn.
+2	foot.link	fixed	Marks joined by a dashed link on the time strip may be one occasion: each joined group is counted once in the counts per occasion below. Inside a month of more than 8 marks the links are left out.	b-meta-groups_counted	value	91
+2	foot.fno	number	50	b-count-first_name_only_not_drawn	value	50
+2	foot.fno.p2	fixed	" more occasions are in documents that never print the name Gates and say only ""Bill"" or ""BG""; "	-	script	" more occasions are in documents that never print the name Gates and say only ""Bill"" or ""BG""; "
+2	foot.fnoe	number	13	b-count-first_name_only_epstein_not_drawn	value	13
+2	foot.fno.p3	fixed	 of them with Epstein a party. They are not drawn and are outside every count above.	-	script	 of them with Epstein a party. They are not drawn and are outside every count above.
+2	foot.undated	number	200	b-count-undated_not_drawn	value	200
+2	foot.und.p2	fixed	 more events with no date on the page are in the table and not drawn here.	-	script	 more events with no date on the page are in the table and not drawn here.
+2	foot.myo.p1	fixed	At least 	-	script	At least 
+2	foot.myo	number	104	b-count-month_or_year_only_not_drawn	value	104
+2	foot.myo.p2	fixed	 more events dated only to a month or a year are not drawn: each falls in a period that holds a day-dated mark, and may be one of those marks.	-	script	 more events dated only to a month or a year are not drawn: each falls in a period that holds a day-dated mark, and may be one of those marks.
+2	foot.grp.p0	fixed	Counted once per occasion: at least 	-	script	Counted once per occasion: at least 
+2	grp.set	number	35	b-count-set	value	35
+2	foot.grp.p1	fixed	 set and at least 	-	script	 set and at least 
+2	grp.held	number	20	b-count-shown_held	value	20
+2	foot.grp.p2	fixed	 shown held, of them at least 	-	script	 shown held, of them at least 
+2	grp.se	number	16	b-count-set_epstein	value	16
+2	foot.grp.p3	fixed	 set and at least 	-	script	 set and at least 
+2	grp.she	number	8	b-count-shown_held_epstein	value	8
+2	foot.grp.p4	fixed	 shown held with Epstein at it. Also at least 	-	script	 shown held with Epstein at it. Also at least 
+2	grp.proposed	number	35	b-count-proposed	value	35
+2	foot.grp.p5	fixed	 proposed and at least 	-	script	 proposed and at least 
+2	grp.calledoff	number	1	b-count-called_off	value	1
+2	foot.grp.p6	fixed	 called off.	-	script	 called off.
+2	foot.dates	fixed	A date is the date the page gives, at the precision it prints (day, month or year). Names and places as the pages print them; nothing under a redaction bar is drawn.	-	script	A date is the date the page gives, at the precision it prints (day, month or year). Names and places as the pages print them; nothing under a redaction bar is drawn.
+2	foot.docdated	fixed	'doc. dated': the date is the message's own.	-	script	'doc. dated': the date is the message's own.
+2	foot.derived	fixed	'rel.': the page gives the day relative to its own date.	-	script	'rel.': the page gives the day relative to its own date.
+2	foot.src	sources	Sources: U.S. Justice Department, Epstein releases (document numbers in the table).	-	script	Sources: U.S. Justice Department, Epstein releases (document numbers in the table).

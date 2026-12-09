@@ -1,0 +1,34 @@
+image	eid	kind	text	mark_id	source_column	source_value
+1	days.p0	fixed	The released pages put a meeting, meal, call, trip or stay for Bill Gates, held, set or proposed, on at least 	-	script	The released pages put a meeting, meal, call, trip or stay for Bill Gates, held, set or proposed, on at least 
+1	days.dt	number	64	fig_b_days.tsv:different_days_of_thing	value	64
+1	days.p1	fixed	 different days; on at least 	-	script	 different days; on at least 
+1	days.dte	number	35	fig_b_days.tsv:different_days_of_thing_epstein_party	value	35
+1	days.p2	fixed	 of them the pages make Epstein a party.	-	script	 of them the pages make Epstein a party.
+1	held.p0	fixed	A page reports one of them held on at least 	-	script	A page reports one of them held on at least 
+1	held.h	number	19	fig_b_days.tsv:different_days_reported_held_of_thing	value	19
+1	held.p1	fixed	 of those days, on at least 	-	script	 of those days, on at least 
+1	held.he	number	8	fig_b_days.tsv:different_days_reported_held_with_epstein_of_thing	value	8
+1	held.p2	fixed	 with Epstein at it.	-	script	 with Epstein at it.
+1	msg.p0	fixed	On at least 	-	script	On at least 
+1	msg.dm	number	35	fig_b_days.tsv:different_days_of_message_only	value	35
+1	msg.p1	fixed	 further days a message plans or proposes one and the page names no day for it; on at least 	-	script	 further days a message plans or proposes one and the page names no day for it; on at least 
+1	msg.dme	number	31	fig_b_days.tsv:different_days_of_message_only_epstein_party	value	31
+1	msg.p2	fixed	 of them the message makes Epstein a party.	-	script	 of them the message makes Epstein a party.
+1	legend.kind.thing	legend	coloured: the pages put a meeting, meal, call, trip or stay on that day	-	script	coloured: the pages put a meeting, meal, call, trip or stay on that day
+1	legend.kind.message	legend	grey: a message of that day plans or proposes one; the page names no day for it	-	script	grey: a message of that day plans or proposes one; the page names no day for it
+1	legend.status.reported_held	legend	reported held	-	script	reported held
+1	legend.status.set	legend	set for the day	-	script	set for the day
+1	legend.status.proposed	legend	proposed	-	script	proposed
+1	axis.2010	axis	2010	-	year range of the day-dated marks	2010
+1	axis.2011	axis	2011	-	year range of the day-dated marks	2011
+1	axis.2012	axis	2012	-	year range of the day-dated marks	2012
+1	axis.2013	axis	2013	-	year range of the day-dated marks	2013
+1	axis.2014	axis	2014	-	year range of the day-dated marks	2014
+1	axis.2015	axis	2015	-	year range of the day-dated marks	2015
+1	axis.2016	axis	2016	-	year range of the day-dated marks	2016
+1	axis.2017	axis	2017	-	year range of the day-dated marks	2017
+1	axis.2018	axis	2018	-	year range of the day-dated marks	2018
+1	axis.2019	axis	2019	-	year range of the day-dated marks	2019
+1	kicker	fixed	Bill Gates and Jeffrey Epstein · the days in the released pages	-	script	Bill Gates and Jeffrey Epstein · the days in the released pages
+1	strip.label	fixed	One tile per day, in its month	-	script	One tile per day, in its month
+1	foot.line	fixed	Every count is a floor: at least this many. Sources: U.S. Justice Department, Epstein releases.	-	script	Every count is a floor: at least this many. Sources: U.S. Justice Department, Epstein releases.
