@@ -106,6 +106,17 @@ here.
 
 The fourth document's thread prints "also Jet suite for Friday to Bedford,".
 
+## Larry Visoski's signature
+
+EFTA02421639 is a one-page email of September 20, 2010 to `jeevacation@gmail.com`, subject "Pilot info"; the page
+is in `larry_visoski_signature/pages/`. The card does not show it. It closes:
+
+> Thank you,
+>
+> Larry Visoski
+>
+> Chief Pilot to Mr. Epstein's flight operations
+
 ## What the pages do not say
 
 The thread arranges a meeting. The schedule lists the appointment as to be decided; the 2019 email speaks of a
@@ -128,8 +139,11 @@ The thread prints "Bill"; no page of it prints "Gates".
 - `fifth_document/`: the fifth document's page, rendered at 200 dpi, black bars as released, with
   `fifth_document/pages/SHA256SUMS`, and `fifth_document/strings.tsv`: its lines, word for word as the page prints
   them, read from the page image.
+- `larry_visoski_signature/`: the page of EFTA02421639, rendered at 200 dpi, black bars as released, with
+  `larry_visoski_signature/pages/SHA256SUMS`, and `larry_visoski_signature/strings.tsv`: its header and its
+  closing lines, word for word as the page prints them, read from the page image.
 - `build.py`, `selftest.py`, `REDRAW.md`: the program that draws the card from `strings.tsv` and `pages/`, its
   self-test, and the one command that draws it again.
 - `MANIFEST.sha256`: the sha256 of the files of this folder as the drawing program left them.
 
-Source: U.S. Justice Department, Epstein releases: EFTA01752808, EFTA00284873, EFTA02605231, EFTA00378907, EFTA02120033.
+Source: U.S. Justice Department, Epstein releases: EFTA01752808, EFTA00284873, EFTA02605231, EFTA00378907, EFTA02120033, EFTA02421639.
