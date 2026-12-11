@@ -80,6 +80,32 @@ Larry Visoski's message prints "Mr Bill Gates". It calls the trip "the December 
 lines of the thread put the trip to Washington on Tuesday; one of them prints "Tues. Dec. 2", and the schedule's
 heading for that Tuesday is December 3. The message says what "he wants": a plan.
 
+## A fifth document: Larry Visoski's request for a plane, the same day
+
+EFTA02120033 is a one-page email of November 27, 2013, subject "Epstein charter", from Larry Visoski; the page is
+in `fifth_document/pages/`. The card does not show it. Its message, whole but for its last line "Sent from my
+iPhone":
+
+> Hello Chris,
+>
+> December 6th KTEB-KBED-TEB.
+>
+> I need to reserve a jet suite plane for Jeffrey Epstein for Friday Dec 6th, depart TEB - BED 8am and return 8pm BED-TEB same day.
+>
+> Can you quote this?
+>
+> Thx
+>
+> Larry Visoski
+>
+> Chief pilot
+
+The page is headed "Sent: Wed 11/27/2013 6:33:23 PM". The printed times of these pages are not in one time zone:
+this message and the messages of the fourth document are of the same day, and no order between them is given
+here.
+
+The fourth document's thread prints "also Jet suite for Friday to Bedford,".
+
 ## What the pages do not say
 
 The thread arranges a meeting. The schedule lists the appointment as to be decided; the 2019 email speaks of a
@@ -99,8 +125,11 @@ The thread prints "Bill"; no page of it prints "Gates".
 - `fourth_document/`: the fourth document's first two pages, rendered at 200 dpi, black bars as released, with
   `fourth_document/pages/SHA256SUMS`, and `fourth_document/strings.tsv`: the lines quoted from it above, word for
   word as the page prints them, read from the page image.
+- `fifth_document/`: the fifth document's page, rendered at 200 dpi, black bars as released, with
+  `fifth_document/pages/SHA256SUMS`, and `fifth_document/strings.tsv`: its lines, word for word as the page prints
+  them, read from the page image.
 - `build.py`, `selftest.py`, `REDRAW.md`: the program that draws the card from `strings.tsv` and `pages/`, its
   self-test, and the one command that draws it again.
 - `MANIFEST.sha256`: the sha256 of the files of this folder as the drawing program left them.
 
-Source: U.S. Justice Department, Epstein releases: EFTA01752808, EFTA00284873, EFTA02605231, EFTA00378907.
+Source: U.S. Justice Department, Epstein releases: EFTA01752808, EFTA00284873, EFTA02605231, EFTA00378907, EFTA02120033.

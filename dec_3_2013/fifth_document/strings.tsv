@@ -1,0 +1,9 @@
+string_id	doc	page_efta	page	part	text_as_printed	may_be_set_in_type	note
+V1	EFTA02120033	EFTA02120033	1	header	To: [bar] | Cc: Rich Kahn[bar] | From: Larry Visoski | Sent: Wed 11/27/2013 6:33:23 PM | Subject: Epstein charter	yes	the page's only message
+V2	EFTA02120033	EFTA02120033	1	line	Hello Chris,	yes	
+V3	EFTA02120033	EFTA02120033	1	line	December 6th KTEB-KBED-TEB.	yes	
+V4	EFTA02120033	EFTA02120033	1	line	I need to reserve a jet suite plane for Jeffrey Epstein for Friday Dec 6th, depart TEB - BED 8am and return 8pm BED-TEB same day.	yes	"two lines on the page, joined here with one space after ""6th,"""
+V5	EFTA02120033	EFTA02120033	1	line	Can you quote this?	yes	
+V6	EFTA02120033	EFTA02120033	1	line	Thx	yes	
+V7	EFTA02120033	EFTA02120033	1	line	Larry Visoski	yes	the signature
+V8	EFTA02120033	EFTA02120033	1	line	Chief pilot	yes	under V7
