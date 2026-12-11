@@ -52,6 +52,34 @@ CNBC, September 10, 2019, reporting an interview Bill Gates gave The Wall Street
 Source: <https://www.cnbc.com/2019/09/10/bill-gates-met-with-jeffrey-epstein-to-connect-with-rich-people.html>
 (read 2026-12-07; row in `statements.tsv`). The Wall Street Journal's own page was not read.
 
+## A fourth document: Larry Visoski's message of November 27, 2013
+
+EFTA00378907 is an email thread of November 27, 2013, subject "Re: FYI-JE", four pages; its first two pages
+(EFTA00378907 and EFTA00378908) are in `fourth_document/pages/`. The card does not show it. One message of the
+thread, whole:
+
+> On Nov 27, 2013, at 1:42 PM, Larry Visoski <[bar]> wrote:
+>
+> The only firm times that I have [bar] that he wants to be in Washington DC at 1:30pm to meet with Mr Bill Gates in the afternoon and he wants to leave Washington DC at 6 PM returning to New York this is for the December 6 trip on Friday, thanks
+
+Lower on the same page, the same day:
+
+> Hello [bar] do you have the departure times for the trip on Tuesday and the trip on Friday? Thanks Larry
+
+> JE wants to book charter for Tuesday to Washington DC, Meridian charter in TEB can fly into Ragan airport in DCA,.
+>
+> also Jet suite for Friday to Bedford,
+
+> Jeffrey now says he will go to Wash, DC on Tues. Dec. 2, wheels up at 1pm…he did not say if this will be with his plane/commercial/hired jet…
+
+The schedule on the next page, under the heading "Tuesday Dec. 3, 2013 NY":
+
+> 1:00pm Wheels up to Washington, DC
+
+Larry Visoski's message prints "Mr Bill Gates". It calls the trip "the December 6 trip on Friday". The other
+lines of the thread put the trip to Washington on Tuesday; one of them prints "Tues. Dec. 2", and the schedule's
+heading for that Tuesday is December 3. The message says what "he wants": a plan.
+
 ## What the pages do not say
 
 The thread arranges a meeting. The schedule lists the appointment as to be decided; the 2019 email speaks of a
@@ -68,8 +96,11 @@ The thread prints "Bill"; no page of it prints "Gates".
 - `pages/`: the five released pages, rendered at 200 dpi, black bars as released, with `pages/SHA256SUMS`.
 - `figure/`: the card (`figure.png`, `figure_1200.png`), the page it is rendered from (`figure.html`), the five
   page crops it shows (`crops/`, `crops.tsv`) and the list of every text on it (`elements.tsv`).
+- `fourth_document/`: the fourth document's first two pages, rendered at 200 dpi, black bars as released, with
+  `fourth_document/pages/SHA256SUMS`, and `fourth_document/strings.tsv`: the lines quoted from it above, word for
+  word as the page prints them, read from the page image.
 - `build.py`, `selftest.py`, `REDRAW.md`: the program that draws the card from `strings.tsv` and `pages/`, its
   self-test, and the one command that draws it again.
 - `MANIFEST.sha256`: the sha256 of the files of this folder as the drawing program left them.
 
-Source: U.S. Justice Department, Epstein releases: EFTA01752808, EFTA00284873, EFTA02605231.
+Source: U.S. Justice Department, Epstein releases: EFTA01752808, EFTA00284873, EFTA02605231, EFTA00378907.

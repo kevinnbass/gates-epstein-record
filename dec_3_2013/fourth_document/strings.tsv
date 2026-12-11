@@ -1,0 +1,13 @@
+string_id	doc	page_efta	page	part	text_as_printed	may_be_set_in_type	note
+F1	EFTA00378907	EFTA00378907	1	header	"From: [bar] | To: Larry Visoski <[bar]> | Cc: ""[bar]"" <[bar]> | Subject: Re: FYI-JE | Date: Wed, 27 Nov 2013 18:53:37 +0000"	yes	the top message of the thread
+F2	EFTA00378907	EFTA00378907	1	line	On Nov 27, 2013, at 1:42 PM, Larry Visoski <[bar]> wrote:	yes	
+F3	EFTA00378907	EFTA00378907	1	line	The only firm times that I have [bar] that he wants to be in Washington DC at 1:30pm to meet with Mr Bill Gates in the afternoon and he wants to leave Washington DC at 6 PM returning to New York this is for the December 6 trip on Friday, thanks	yes	"the whole message under F2, before its line ""Sent from my iPhone"""
+F4	EFTA00378907	EFTA00378907	1	line	On Nov 27, 2013, at 12:51 PM, Larry Visoski <[bar]> wrote:	yes	
+F5	EFTA00378907	EFTA00378907	1	line	Hello [bar] do you have the departure times for the trip on Tuesday and the trip on Friday? Thanks Larry	yes	"the whole message under F4, before its line ""Sent from my iPhone"""
+F6	EFTA00378907	EFTA00378907	1	line	On Nov 27, 2013, at 12:29 PM, Lvjet <[bar]> wrote:	yes	
+F7	EFTA00378907	EFTA00378907	1	line	JE wants to book charter for Tuesday to Washington DC, Meridian charter in TEB can fly into Ragan airport in DCA,.	yes	
+F8	EFTA00378907	EFTA00378907	1	line	also Jet suite for Friday to Bedford,	yes	
+F9	EFTA00378907	EFTA00378907	1	header	Sent: Wed, Nov 27, 2013 12:26 pm | Subject: FYI-JE	yes	the first message of the thread, at the foot of page 1; its From line is a bar
+F10	EFTA00378907	EFTA00378907	1	line	Jeffrey now says he will go to Wash, DC on Tues. Dec. 2, wheels up at 1pm…he did not say if this will be with his plane/commercial/hired jet…	yes	"the page prints ""Tues. Dec. 2"""
+F11	EFTA00378907	EFTA00378908	2	line	Tuesday Dec. 3, 2013 NY	yes	"a day's heading in the schedule under the words ""Below is the latest schedule:"""
+F12	EFTA00378907	EFTA00378908	2	line	1:00pm Wheels up to Washington, DC	yes	under F11
